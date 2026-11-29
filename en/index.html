@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Movement for Children's Rights</title>
+<meta name="description" content="The Movement for Children's Rights: vision, work and journey since 2010. My rights, our rights, your rights.">
+<meta property="og:title" content="The Movement for Children's Rights">
+<meta property="og:image" content="../media/og.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Rubik:wght@500;700;800&display=swap">
+<style>
+/* Concept: bright, sky-and-grass palette taken from the movement's banner: blue, pink, sun yellow, orange and green. The banner opens the page; children of different heights stand on a strip of grass below it. */
+:root{
+  --bg:#F6FBFF; --surface:#FFFFFF; --band:#E6F4FF; --ink:#12274F; --muted:#42587F; --line:#CDE2F5;
+  --brand:#1768C9; --on-brand:#FFFFFF; --brand-soft:#E0EEFF; --brand-text:#124A9F;
+  --sun:#FFC93C; --coral:#E6317F; --leaf:#5CB82E; --orange:#F7941D;
+  --hero-a:#CFEAFF; --hero-b:#F4FAFF; --hero-ink:#12274F; --hero-accent:#D81B6A;
+  --f-display:'Rubik','Heebo',system-ui,sans-serif; --f-body:'Heebo',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0A1B33; --surface:#10264A; --band:#0D2140; --ink:#EAF2FF; --muted:#A3B9DB; --line:#22406B;
+  --brand:#5AA9FF; --on-brand:#06162E; --brand-soft:#163A6B; --brand-text:#8FC4FF;
+  --hero-a:#0B2A55; --hero-b:#0F3A73; --hero-ink:#FFFFFF; --hero-accent:#FFC93C; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0A1B33; --surface:#10264A; --band:#0D2140; --ink:#EAF2FF; --muted:#A3B9DB; --line:#22406B;
+  --brand:#5AA9FF; --on-brand:#06162E; --brand-soft:#163A6B; --brand-text:#8FC4FF;
+  --hero-a:#0B2A55; --hero-b:#0F3A73; --hero-ink:#FFFFFF; --hero-accent:#FFC93C; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:18px;line-height:1.7;direction:ltr}
+.wrap{max-width:1120px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);line-height:1.2;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--brand-text)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;inset-inline-start:8px;top:-60px;background:var(--sun);color:#1a1a1a;padding:8px 14px;border-radius:8px;z-index:20}
+.skip:focus{top:8px}
+
+/* hero */
+.top{margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);background:var(--surface);border-bottom:1px solid var(--line)}
+.bannerwrap{max-width:1400px;margin-inline:auto}
+.banner{display:block;width:100%;height:auto}
+@media(max-width:700px){.banner{aspect-ratio:16/10;object-fit:cover;object-position:100% center}}
+.stripe{height:8px;background:linear-gradient(90deg,var(--brand) 0 20%,var(--coral) 20% 40%,var(--sun) 40% 60%,var(--orange) 60% 80%,var(--leaf) 80% 100%)}
+.hero{background:linear-gradient(180deg,var(--hero-a),var(--hero-b));color:var(--hero-ink);overflow:hidden}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;flex-wrap:wrap}
+.brand{font-family:var(--f-display);font-weight:700;font-size:1.05rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand i{width:14px;height:14px;border-radius:50%;background:var(--sun);display:inline-block;box-shadow:-9px 5px 0 -2px var(--coral)}
+.nav ul{display:flex;gap:6px 20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav ul a{color:var(--ink);text-decoration:none;font-size:.95rem;opacity:.92;padding:4px 2px;border-bottom:2px solid transparent}
+.nav ul a:hover{border-color:var(--sun)}
+.hero-body{padding-block:clamp(28px,6vw,72px) 0}
+.kicker{font-family:var(--f-display);font-weight:500;font-size:.95rem;letter-spacing:.04em;color:var(--hero-accent);margin-bottom:14px}
+.hero h1{font-size:clamp(2.3rem,7.2vw,5rem);font-weight:800;max-width:15ch}
+.hero h1 span{color:var(--hero-accent)}
+.hero .lead{margin-top:20px;max-width:34em;font-size:clamp(1.05rem,2.4vw,1.28rem);opacity:.95}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 1rem var(--f-display);padding:13px 22px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-sun{background:var(--sun);color:#1b1b1b}
+.btn-sun:hover{background:#ffd462}
+.btn-line{border-color:var(--brand);color:var(--brand-text);background:transparent}
+.btn-line:hover{background:var(--brand-soft)}
+.btn-brand{background:var(--brand);color:var(--on-brand)}
+.btn-brand:hover{filter:brightness(1.08)}
+.chain{margin-top:clamp(24px,4vw,44px);display:block;width:100%;height:auto;max-height:190px}
+.chain g.kid{animation:bob 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.chain g.kid{animation:none}html{scroll-behavior:auto}}
+
+/* sections */
+section{padding-block:clamp(52px,8vw,96px)}
+.eyebrow{font-family:var(--f-display);font-weight:700;font-size:.9rem;color:var(--brand-text);letter-spacing:.04em;margin-bottom:10px}
+h2{font-size:clamp(1.8rem,4.6vw,2.9rem);font-weight:800;max-width:20ch}
+.sub{margin-top:14px;max-width:38em;color:var(--muted)}
+.band{background:var(--band);border-block:1px solid var(--line)}
+
+/* numbers */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:0}
+.stat{padding:22px 4px;border-top:4px solid var(--c,var(--sun))}
+.stat b{display:block;font:800 clamp(2.4rem,6vw,3.6rem)/1 var(--f-display);font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);display:block;margin-top:8px;font-size:1rem}
+
+/* vision */
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:36px}
+.pillar{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px}
+.pillar .dot{width:46px;height:46px;border-radius:50%;background:var(--c);margin-bottom:18px;box-shadow:12px 8px 0 -4px color-mix(in srgb,var(--c) 40%,transparent)}
+.pillar h3{font-size:1.4rem;margin-bottom:8px}
+.pillar p{color:var(--muted);font-size:1rem}
+.quote{margin-top:44px;padding:clamp(24px,4vw,44px);border-radius:26px;background:var(--brand-soft);font:700 clamp(1.4rem,3.6vw,2.2rem)/1.35 var(--f-display)}
+.quote small{display:block;margin-top:12px;font:400 .95rem var(--f-body);color:var(--muted)}
+
+/* timeline */
+.tl{list-style:none;margin:40px 0 0;padding:0;border-inline-start:3px solid var(--line);display:grid;gap:6px}
+.tl li{position:relative;padding:6px 0 22px;padding-inline-start:28px}
+.tl li::before{content:"";position:absolute;inset-inline-start:-11px;top:12px;width:19px;height:19px;border-radius:50%;background:var(--c,var(--brand));border:4px solid var(--bg)}
+.band .tl li::before{border-color:var(--band)}
+.tl time{font:700 .95rem var(--f-display);color:var(--brand-text);font-variant-numeric:tabular-nums}
+.tl h3{font-size:1.25rem;margin:2px 0 4px}
+.tl p{color:var(--muted);font-size:1rem;max-width:44em}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:36px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;min-width:0}
+.band .card{background:var(--bg)}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:1rem}
+.tag{display:inline-block;font:700 .78rem var(--f-display);padding:3px 11px;border-radius:999px;background:var(--brand-soft);color:var(--brand-text);margin-bottom:12px}
+.note{margin-top:22px;font-size:.92rem;color:var(--muted);max-width:46em}
+
+/* rights chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{padding:9px 18px;border-radius:999px;font:700 1rem var(--f-display);background:var(--c);color:#1b1b1b}
+
+/* awards */
+.award{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:start}
+@media(min-width:860px){.award{grid-template-columns:1fr 1.15fr;gap:56px}}
+.names{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:6px}
+.names span{padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-size:.95rem}
+.band .names span{background:var(--bg)}
+.names h3{flex-basis:100%;font-size:1rem;color:var(--muted);font-family:var(--f-body);font-weight:500;margin-top:14px}
+.medal{display:flex;align-items:center;gap:14px;margin-top:20px;color:var(--muted);font-size:.95rem}
+
+/* join + contact */
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+@media(min-width:860px){.cols{grid-template-columns:1fr 1fr;gap:64px}}
+.steps{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:16px}
+.steps li{display:flex;gap:16px;align-items:flex-start}
+.steps i{flex:none;width:12px;height:12px;border-radius:50%;margin-top:11px;background:var(--c)}
+.steps b{font-family:var(--f-display)}
+.steps span{color:var(--muted);display:block;font-size:1rem}
+form{display:grid;gap:14px;margin-top:26px}
+label{font:700 .92rem var(--f-display)}
+select{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:6px}
+select:focus{border-color:var(--brand);outline:none}
+input,textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:6px}
+input:focus,textarea:focus{border-color:var(--brand);outline:none}
+textarea{min-height:130px;resize:vertical}
+.mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}
+.mail{font:700 1.05rem var(--f-display);direction:ltr;user-select:all;background:var(--brand-soft);color:var(--brand-text);padding:9px 16px;border-radius:12px}
+.copy{font:700 .9rem var(--f-display);background:transparent;color:var(--brand-text);border:2px solid var(--brand);border-radius:999px;padding:8px 16px;cursor:pointer}
+.copy:hover{background:var(--brand-soft)}
+.social{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;list-style:none;padding:0}
+.social a{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:999px;background:var(--surface);border:2px solid var(--line);color:var(--ink);text-decoration:none;font:700 1rem var(--f-display)}
+.social a:hover{border-color:var(--brand)}
+.social a::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c,var(--brand))}
+.status{min-height:1.6em;font-size:.95rem;color:var(--muted)}
+
+
+/* documents */
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:36px}
+.doc{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--c,var(--brand));border-radius:18px;padding:24px;min-width:0}
+.doc h3{font-size:1.15rem}
+.doc .meta{font-size:.9rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.doc .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:12px}
+.doc .btn{padding:9px 18px;font-size:.92rem}
+.btn-ghost{border-color:var(--brand);color:var(--brand-text);background:transparent}
+.btn-ghost:hover{background:var(--brand-soft)}
+
+/* feature video */
+.feature{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center;margin-top:36px;background:var(--bg);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,40px)}
+@media(min-width:760px){.feature{grid-template-columns:minmax(0,1fr) 300px;gap:48px}}
+.feature h3{font-size:clamp(1.3rem,3vw,1.8rem);margin:6px 0 10px}
+.feature p{color:var(--muted)}
+.feature video{width:100%;max-width:300px;aspect-ratio:9/16;border-radius:20px;background:#0b1a20;justify-self:center;display:block}
+
+.help{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+.help div{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--sun);border-radius:16px;padding:18px 20px}
+.help b{display:block;font:800 1.6rem var(--f-display);color:var(--brand-text);text-align:right;unicode-bidi:embed}
+.help span{display:block;color:var(--muted);font-size:.95rem;margin-top:4px}
+
+/* decades */
+.era{display:flex;align-items:center;gap:18px;margin-top:48px}
+.decade{font:800 clamp(1.5rem,4vw,2.3rem) var(--f-display);color:var(--brand-text)}
+.era .rule{flex:1;height:6px;border-radius:6px;background:linear-gradient(90deg,var(--brand),var(--coral),var(--sun),var(--orange),var(--leaf))}
+.tcs{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.tc{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--c,var(--brand));border-radius:16px;padding:18px 20px;min-width:0}
+.tc time{font:700 .9rem var(--f-display);color:var(--brand-text);font-variant-numeric:tabular-nums}
+.tc h3{font-size:1.1rem;margin:4px 0 6px}
+.tc p{color:var(--muted);font-size:.96rem;line-height:1.6}
+
+/* video gallery */
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:36px}
+.vcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.vcard video{width:100%;aspect-ratio:9/16;background:#0b1a20;display:block}
+.vtxt{padding:18px 20px 22px}
+.vtxt h3{font-size:1.1rem;margin:2px 0 8px}
+.vtxt p{color:var(--muted);font-size:.95rem;line-height:1.6}
+
+/* conference */
+.conf{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;margin-top:36px;align-items:start}
+@media(min-width:900px){.conf{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px}}
+.player{aspect-ratio:16/9;width:100%;border:0;border-radius:20px;background:#0b1a20;display:block}
+.vidlink{display:inline-block;margin-top:12px;font-size:.95rem}
+.who h3{font-size:1.1rem;margin:0 0 12px}
+.who ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:8px}
+.who li{padding:10px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:1rem}
+.who li.star{background:var(--sun);border-color:var(--sun);color:#1b1b1b;font-weight:700}
+.who li small{display:block;color:var(--muted);font-size:.88rem}
+.who li.star small{color:#3a3a3a}
+
+footer{background:#12274F;color:#fff;border-top:8px solid;border-image:linear-gradient(90deg,#1768C9 0 20%,#E6317F 20% 40%,#FFC93C 40% 60%,#F7941D 60% 80%,#5CB82E 80% 100%) 1;padding-block:44px 52px;font-size:.95rem}
+footer .wrap{display:grid;gap:12px}
+footer b{font:800 1.3rem var(--f-display)}
+footer .social{margin:4px 0}
+footer .social a{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+footer .social a:hover{border-color:#FFC93C}
+footer p{opacity:.85;max-width:46em}
+footer .slogan{color:var(--sun);font:700 1.05rem var(--f-display);opacity:1}
+.aka{margin-top:12px;font-size:.92rem;color:var(--muted);max-width:40em}
+</style>
+<style>
+body{direction:ltr}
+.brand i{box-shadow:9px 5px 0 -2px var(--coral)}
+.tc,.card,.pillar{text-align:left}
+.nav ul a[lang="he"]{font-weight:700}
+.hero h1{max-width:16ch}
+.help b{text-align:left}
+</style>
+<link rel="canonical" href="https://childrights.github.io/en/">
+<link rel="alternate" hreflang="he" href="https://childrights.github.io/">
+<link rel="alternate" hreflang="en" href="https://childrights.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://childrights.github.io/">
+<meta property="og:url" content="https://childrights.github.io/en/">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NGO", "name": "The Movement for Children's Rights", "alternateName": ["התנועה לזכויות הילד והילדה","התנועה האזרחית לזכויות הילד","התנועה האזרחית לזכויות הילד והילדה","The Civil Movement for Children's Rights"], "url": "https://childrights.github.io/en/", "logo": "https://childrights.github.io/media/og.jpg", "foundingDate": "2010-11-20", "foundingLocation": {"@type": "Place", "name": "ירושלים"}, "slogan": "My rights, our rights, your rights", "email": "tcmchildrights.il@gmail.com", "description": "A civic movement working for the rights of girls, boys and young people in Israel: legislation, awareness, the \"Shield for Boys and Girls\" award and an annual International Children's Rights Day conference.", "areaServed": "IL", "inLanguage": ["he", "en"], "sameAs": ["https://www.facebook.com/childrights", "https://www.instagram.com/childrights.il", "https://www.threads.net/@childrights.il", "https://youtube.com/channel/UCOi1GnuAeMv6ZY_biIukL3g", "https://www.tiktok.com/@childrights.il", "https://x.com/childrightsil", "https://hoo.be/childrights.il", "https://hoo.be/childrights"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="top"><div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top"><i></i>The Movement for Children's Rights</a>
+      <ul>
+        <li><a href="#vision">Vision</a></li>
+        <li><a href="#path">Journey</a></li>
+        <li><a href="#work">Our work</a></li>
+        <li><a href="#award">Award</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="../" hreflang="he" lang="he">עברית</a></li>
+      </ul>
+    </nav>
+  </div></div>
+  <div class="bannerwrap"><img class="banner" src="../media/banner.jpg" width="1800" height="670" alt="The Movement for Children's Rights: boys and girls hugging on the grass, looking at the Earth. Every boy and every girl: equal rights, a better future."></div>
+  <div class="stripe"></div>
+  <div class="hero">
+  <div class="wrap">
+    <div class="hero-body" id="top">
+      <p class="kicker">Since 20 November 2010 · Jerusalem</p>
+      <h1>My rights, our rights, <span>your rights.</span></h1>
+      <p class="lead">We work so that every girl and boy, and every young person, is heard, protected and able to grow up in a society that sees them. In the Knesset, in government ministries, in schools and online.</p>
+      <p class="aka">Formerly also known as "The Civil Movement for Children's Rights" (Hebrew: התנועה האזרחית לזכויות הילד, התנועה האזרחית לזכויות הילד והילדה).</p>
+      <div class="cta">
+        <a class="btn btn-sun" href="#contact">Get in touch</a>
+        <a class="btn btn-line" href="#path">Our journey</a>
+      </div>
+      <ul class="social" id="social0" aria-label="The movement's social media"></ul>
+    </div>
+  <svg class="chain" id="chain" viewBox="0 0 900 190" role="img" aria-label="A chain of children of different ages holding hands"></svg>
+  </div>
+  </div>
+</header>
+<main id="main">
+
+<section class="band" id="vision">
+  <div class="wrap">
+    <p class="eyebrow">Vision</p>
+    <h2>A society where every girl and boy is heard</h2>
+    <p class="sub">Children are not only the future. They are people with rights now, and their voices belong where decisions about their lives are made.</p>
+    <div class="pillars">
+      <div class="pillar" style="--c:var(--sun)"><div class="dot"></div><h3>The right to be heard</h3><p>Girls, boys and young people are entitled to express their views and be listened to: in school, in the Knesset and wherever decisions are made about them.</p></div>
+      <div class="pillar" style="--c:var(--coral)"><div class="dot"></div><h3>The right to be protected</h3><p>From bullying, boycotts and violence, from exploitation and abuse, and from discrimination. Online and offline.</p></div>
+      <div class="pillar" style="--c:var(--leaf)"><div class="dot"></div><h3>The right to grow and develop</h3><p>A hot meal, equal education, accommodations for children with disabilities, and an environment that supports their social, spiritual and moral growth.</p></div>
+    </div>
+    <p class="quote">"My rights, our rights, your rights. My responsibility, our responsibility, your responsibility."<small>The movement's slogan</small></p>
+  </div>
+</section>
+
+<section id="path">
+  <div class="wrap">
+    <p class="eyebrow">Journey</p>
+    <h2>From 2010 to today</h2>
+    <p class="sub">Milestones from the movement's work over the years.</p>
+    <ol class="tcs">
+      <li class="tc" style="--c:var(--sun)"><time>20 Nov 2010</time><h3>The movement is founded</h3><p>On International Children's Rights Day, in Jerusalem, activists come together for girls and boys. The movement marks this day as its founding day every year.</p></li>
+      <li class="tc" style="--c:var(--coral)"><time>Dec 2010</time><h3>Rights illustrated for early childhood</h3><p>A bilingual illustrated album that explains rights to the youngest children, such as "I have the right to play".</p></li>
+      <li class="tc" style="--c:var(--leaf)"><time>2011–2012</time><h3>Defending the Student Rights Law</h3><p>The movement opposes attempts to repeal the law and works with the Ministry of Education's student-rights supervision.</p></li>
+      <li class="tc" style="--c:var(--brand)"><time>Dec 2012</time><h3>Declaration of the Rights of the Child in Israel</h3><p>Ten simple, clear rights: development, family life, identity, education, privacy, protection from exploitation and more.</p></li>
+      <li class="tc" style="--c:var(--orange)"><time>2024</time><h3>First "Shield for Boys and Girls" award</h3><p>The movement awards certificates of appreciation to people and organizations who act for children, at an annual event on International Children's Rights Day.</p></li>
+      <li class="tc" style="--c:var(--sun)"><time>25 Jun 2025</time><h3>"And the Girl"</h3><p>By a democratic vote of its members, the movement adds "and the girl" to its Hebrew name.</p></li>
+      <li class="tc" style="--c:var(--coral)"><time>26 Sep 2025</time><h3>Declarations of children's and parents' rights</h3><p>The movement republishes its Declaration of the Rights of the Child, alongside a Declaration of Parents' Rights.</p></li>
+      <li class="tc" style="--c:var(--leaf)"><time>Nov 2026</time><h3>Annual conference and follow-up</h3><p>A Zoom conference on 19 November 2026 with the President of Israel, Isaac Herzog, followed by a second conference on 26 November.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <p class="eyebrow">Our work</p>
+    <h2>What we do</h2>
+    <p class="sub">The movement works through legislation in the Knesset, changes to regulations in government ministries, cooperation with organizations, petitions, events and public awareness. Some of its achievements:</p>
+    <div class="grid">
+      <article class="card"><span class="tag">Education</span><h3>Hot lunches in schools</h3><p>Together with partners, including former MK Ruhama Avraham and the Yedid association. A petition on the issue gathered about 10,000 signatures.</p></article>
+      <article class="card"><span class="tag">Education</span><h3>Protecting the Student Rights Law</h3><p>Preventing its repeal and expanding supervision. The Minister of Education agreed to expand supervision, and in 2025 it became the Unit for Students' Rights and Gender Equality at the Ministry of Education, with a larger team.</p></article>
+      <article class="card"><span class="tag">Equality</span><h3>Against discrimination</h3><p>Partnership in extending the ban on discrimination against students on the basis of gender or sexual orientation.</p></article>
+      <article class="card"><span class="tag">Protection</span><h3>Against bullying and boycotts</h3><p>An action plan for preventing boycotts, violence and bullying, online and offline.</p></article>
+      <article class="card"><span class="tag">Programs</span><h3>Missing children and teens</h3><p>An action plan and petition for finding missing girls, boys and young people, including the campaign "Where is Haymanot?".</p></article>
+      <article class="card"><span class="tag">Programs</span><h3>Mobility for children with disabilities</h3><p>A position paper opposing a reform that could harm children who rely on adapted vehicles.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="award">
+  <div class="wrap">
+    <p class="eyebrow">The "Shield for Boys and Girls" award</p>
+    <h2>Thanking those who protect</h2>
+    <p class="sub">Each year around International Children's Rights Day, the movement awards certificates of appreciation to activists, organizations and public figures who act for children. Winners are chosen from public recommendations and a vote of the movement's members.</p>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2>We'd love to hear from you</h2>
+    <p class="sub">Questions about the rights of children, students and young people? Want to volunteer or suggest a partnership? Write to us.</p>
+    <div class="mailrow"><span class="mail" id="mailText"></span><button class="copy" type="button" id="copyBtn">Copy address</button></div>
+    <ul class="social" id="social" aria-label="The movement's social media"></ul>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <b>The Movement for Children's Rights</b>
+    <p>Former names: "The Civil Movement for Children's Rights", התנועה האזרחית לזכויות הילד, התנועה האזרחית לזכויות הילד והילדה.</p>
+    <p class="slogan">My rights, our rights, your rights. My responsibility, our responsibility, your responsibility.</p>
+    <ul class="social" id="social2" aria-label="The movement's social media"></ul>
+    <p>Active since 20 November 2010 together with organizations, associations, educational institutions and public officials.</p>
+  </div>
+</footer>
+<script>
+const EMAIL='tcmchildrights.il@gmail.com';
+const SOCIALS=[
+ {name:'Facebook',url:'https://www.facebook.com/childrights',c:'#1877F2'},
+ {name:'Instagram',url:'https://www.instagram.com/childrights.il',c:'#E1306C'},
+ {name:'Threads',url:'https://www.threads.net/@childrights.il',c:'#9B9B9B'},
+ {name:'YouTube',url:'https://youtube.com/channel/UCOi1GnuAeMv6ZY_biIukL3g',c:'#FF0033'},
+ {name:'TikTok',url:'https://www.tiktok.com/@childrights.il',c:'#25F4EE'},
+ {name:'X (Twitter)',url:'https://x.com/childrightsil',c:'#8899AA'}
+];
+(function(){
+  var cols=['#FFC93C','#E6317F','#1768C9','#F7941D','#9B5DE5','#FFC93C','#E6317F','#1768C9','#F7941D'];
+  var svg=document.getElementById('chain'),hs=[74,52,90,60,100,66,84,48,78],base=178,n=hs.length,step=900/n,out='',pts=[];
+  for(var i=0;i<n;i++){var h=hs[i];pts.push({cx:step/2+i*step,y:base-h+h*0.42,w:18+h*0.14});}
+  for(var j=0;j<n-1;j++){var a=pts[j],b=pts[j+1];out+='<path d="M'+(a.cx+a.w*0.7)+' '+a.y+' Q'+((a.cx+b.cx)/2)+' '+(Math.max(a.y,b.y)+10)+' '+(b.cx-b.w*0.7)+' '+b.y+'" stroke="'+cols[j]+'" stroke-width="7" stroke-linecap="round" fill="none" opacity=".9"/>';}
+  for(var k=0;k<n;k++){var h2=hs[k],r=11+h2*0.10,w=pts[k].w,t=base-h2,cx=pts[k].cx;out+='<g class="kid" style="animation-delay:'+(k*0.35)+'s"><circle cx="'+cx+'" cy="'+(t-r-4)+'" r="'+r+'" fill="'+cols[k]+'"/><rect x="'+(cx-w)+'" y="'+t+'" width="'+(w*2)+'" height="'+(h2+12)+'" rx="'+w+'" fill="'+cols[k]+'"/></g>';}
+  out+='<path d="M0 184Q75 172 150 184T300 184T450 184T600 184T750 184T900 184V190H0Z" fill="#5CB82E"/>';
+  svg.innerHTML=out;
+  ['social0','social','social2'].forEach(function(id){var ul=document.getElementById(id);SOCIALS.forEach(function(s){var li=document.createElement('li'),a=document.createElement('a');a.href=s.url;a.target='_blank';a.rel='noopener';a.textContent=s.name;a.style.setProperty('--c',s.c);li.appendChild(a);ul.appendChild(li);});});
+  var m=document.getElementById('mailText');m.textContent=EMAIL;
+  var btn=document.getElementById('copyBtn');
+  btn.addEventListener('click',function(){function ok(){btn.textContent='Copied';setTimeout(function(){btn.textContent='Copy address'},1800)}function sel(){var r=document.createRange();r.selectNodeContents(m);var s=getSelection();s.removeAllRanges();s.addRange(r)}try{navigator.clipboard.writeText(EMAIL).then(ok,sel)}catch(e){sel()}});
+})();
+</script>
+</body>
+</html>

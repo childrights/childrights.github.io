@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>התנועה לזכויות הילד והילדה</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="התנועה לזכויות הילד והילדה: החזון, העשייה והדרך מאז 2010. הזכויות שלי, שלנו, שלכן, שלכם.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="התנועה לזכויות הילד והילדה">
+<meta property="og:description" content="לכל ילד ולכל ילדה: זכויות שוות, עתיד טוב יותר. הזכויות שלי, שלנו, שלכן, שלכם.">
+<meta property="og:image" content="media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='20' cy='24' r='11' fill='%23FFC93C'/%3E%3Ccircle cx='42' cy='20' r='9' fill='%23E6317F'/%3E%3Ccircle cx='32' cy='42' r='13' fill='%231768C9'/%3E%3C/svg%3E">
+<script>document.documentElement.lang='he';document.documentElement.dir='rtl';</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Rubik:wght@500;700;800&display=swap">
+<style>
+/* Concept: bright, sky-and-grass palette taken from the movement's banner: blue, pink, sun yellow, orange and green. The banner opens the page; children of different heights stand on a strip of grass below it. */
+:root{
+  --bg:#F6FBFF; --surface:#FFFFFF; --band:#E6F4FF; --ink:#12274F; --muted:#42587F; --line:#CDE2F5;
+  --brand:#1768C9; --on-brand:#FFFFFF; --brand-soft:#E0EEFF; --brand-text:#124A9F;
+  --sun:#FFC93C; --coral:#E6317F; --leaf:#5CB82E; --orange:#F7941D;
+  --hero-a:#CFEAFF; --hero-b:#F4FAFF; --hero-ink:#12274F; --hero-accent:#D81B6A;
+  --f-display:'Rubik','Heebo',system-ui,sans-serif; --f-body:'Heebo',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0A1B33; --surface:#10264A; --band:#0D2140; --ink:#EAF2FF; --muted:#A3B9DB; --line:#22406B;
+  --brand:#5AA9FF; --on-brand:#06162E; --brand-soft:#163A6B; --brand-text:#8FC4FF;
+  --hero-a:#0B2A55; --hero-b:#0F3A73; --hero-ink:#FFFFFF; --hero-accent:#FFC93C; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0A1B33; --surface:#10264A; --band:#0D2140; --ink:#EAF2FF; --muted:#A3B9DB; --line:#22406B;
+  --brand:#5AA9FF; --on-brand:#06162E; --brand-soft:#163A6B; --brand-text:#8FC4FF;
+  --hero-a:#0B2A55; --hero-b:#0F3A73; --hero-ink:#FFFFFF; --hero-accent:#FFC93C; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:18px;line-height:1.7;direction:rtl}
+.wrap{max-width:1120px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);line-height:1.2;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--brand-text)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;inset-inline-start:8px;top:-60px;background:var(--sun);color:#1a1a1a;padding:8px 14px;border-radius:8px;z-index:20}
+.skip:focus{top:8px}
+
+/* hero */
+.top{margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);background:var(--surface);border-bottom:1px solid var(--line)}
+.bannerwrap{max-width:1400px;margin-inline:auto}
+.banner{display:block;width:100%;height:auto}
+@media(max-width:700px){.banner{aspect-ratio:16/10;object-fit:cover;object-position:100% center}}
+.stripe{height:8px;background:linear-gradient(90deg,var(--brand) 0 20%,var(--coral) 20% 40%,var(--sun) 40% 60%,var(--orange) 60% 80%,var(--leaf) 80% 100%)}
+.hero{background:linear-gradient(180deg,var(--hero-a),var(--hero-b));color:var(--hero-ink);overflow:hidden}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;flex-wrap:wrap}
+.brand{font-family:var(--f-display);font-weight:700;font-size:1.05rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand i{width:14px;height:14px;border-radius:50%;background:var(--sun);display:inline-block;box-shadow:-9px 5px 0 -2px var(--coral)}
+.nav ul{display:flex;gap:6px 20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav ul a{color:var(--ink);text-decoration:none;font-size:.95rem;opacity:.92;padding:4px 2px;border-bottom:2px solid transparent}
+.nav ul a:hover{border-color:var(--sun)}
+.hero-body{padding-block:clamp(28px,6vw,72px) 0}
+.kicker{font-family:var(--f-display);font-weight:500;font-size:.95rem;letter-spacing:.04em;color:var(--hero-accent);margin-bottom:14px}
+.hero h1{font-size:clamp(2.3rem,7.2vw,5rem);font-weight:800;max-width:15ch}
+.hero h1 span{color:var(--hero-accent)}
+.hero .lead{margin-top:20px;max-width:34em;font-size:clamp(1.05rem,2.4vw,1.28rem);opacity:.95}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 1rem var(--f-display);padding:13px 22px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-sun{background:var(--sun);color:#1b1b1b}
+.btn-sun:hover{background:#ffd462}
+.btn-line{border-color:var(--brand);color:var(--brand-text);background:transparent}
+.btn-line:hover{background:var(--brand-soft)}
+.btn-brand{background:var(--brand);color:var(--on-brand)}
+.btn-brand:hover{filter:brightness(1.08)}
+.chain{margin-top:clamp(24px,4vw,44px);display:block;width:100%;height:auto;max-height:190px}
+.chain g.kid{animation:bob 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.chain g.kid{animation:none}html{scroll-behavior:auto}}
+
+/* sections */
+section{padding-block:clamp(52px,8vw,96px)}
+.eyebrow{font-family:var(--f-display);font-weight:700;font-size:.9rem;color:var(--brand-text);letter-spacing:.04em;margin-bottom:10px}
+h2{font-size:clamp(1.8rem,4.6vw,2.9rem);font-weight:800;max-width:20ch}
+.sub{margin-top:14px;max-width:38em;color:var(--muted)}
+.band{background:var(--band);border-block:1px solid var(--line)}
+
+/* numbers */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:0}
+.stat{padding:22px 4px;border-top:4px solid var(--c,var(--sun))}
+.stat b{display:block;font:800 clamp(2.4rem,6vw,3.6rem)/1 var(--f-display);font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);display:block;margin-top:8px;font-size:1rem}
+
+/* vision */
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:36px}
+.pillar{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px}
+.pillar .dot{width:46px;height:46px;border-radius:50%;background:var(--c);margin-bottom:18px;box-shadow:12px 8px 0 -4px color-mix(in srgb,var(--c) 40%,transparent)}
+.pillar h3{font-size:1.4rem;margin-bottom:8px}
+.pillar p{color:var(--muted);font-size:1rem}
+.quote{margin-top:44px;padding:clamp(24px,4vw,44px);border-radius:26px;background:var(--brand-soft);font:700 clamp(1.4rem,3.6vw,2.2rem)/1.35 var(--f-display)}
+.quote small{display:block;margin-top:12px;font:400 .95rem var(--f-body);color:var(--muted)}
+
+/* timeline */
+.tl{list-style:none;margin:40px 0 0;padding:0;border-inline-start:3px solid var(--line);display:grid;gap:6px}
+.tl li{position:relative;padding:6px 0 22px;padding-inline-start:28px}
+.tl li::before{content:"";position:absolute;inset-inline-start:-11px;top:12px;width:19px;height:19px;border-radius:50%;background:var(--c,var(--brand));border:4px solid var(--bg)}
+.band .tl li::before{border-color:var(--band)}
+.tl time{font:700 .95rem var(--f-display);color:var(--brand-text);font-variant-numeric:tabular-nums}
+.tl h3{font-size:1.25rem;margin:2px 0 4px}
+.tl p{color:var(--muted);font-size:1rem;max-width:44em}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:36px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;min-width:0}
+.band .card{background:var(--bg)}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:1rem}
+.tag{display:inline-block;font:700 .78rem var(--f-display);padding:3px 11px;border-radius:999px;background:var(--brand-soft);color:var(--brand-text);margin-bottom:12px}
+.note{margin-top:22px;font-size:.92rem;color:var(--muted);max-width:46em}
+
+/* rights chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{padding:9px 18px;border-radius:999px;font:700 1rem var(--f-display);background:var(--c);color:#1b1b1b}
+
+/* awards */
+.award{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:start}
+@media(min-width:860px){.award{grid-template-columns:1fr 1.15fr;gap:56px}}
+.names{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:6px}
+.names span{padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-size:.95rem}
+.band .names span{background:var(--bg)}
+.names h3{flex-basis:100%;font-size:1rem;color:var(--muted);font-family:var(--f-body);font-weight:500;margin-top:14px}
+.medal{display:flex;align-items:center;gap:14px;margin-top:20px;color:var(--muted);font-size:.95rem}
+
+/* join + contact */
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+@media(min-width:860px){.cols{grid-template-columns:1fr 1fr;gap:64px}}
+.steps{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:16px}
+.steps li{display:flex;gap:16px;align-items:flex-start}
+.steps i{flex:none;width:12px;height:12px;border-radius:50%;margin-top:11px;background:var(--c)}
+.steps b{font-family:var(--f-display)}
+.steps span{color:var(--muted);display:block;font-size:1rem}
+form{display:grid;gap:14px;margin-top:26px}
+label{font:700 .92rem var(--f-display)}
+select{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:6px}
+select:focus{border-color:var(--brand);outline:none}
+input,textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:6px}
+input:focus,textarea:focus{border-color:var(--brand);outline:none}
+textarea{min-height:130px;resize:vertical}
+.mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}
+.mail{font:700 1.05rem var(--f-display);direction:ltr;user-select:all;background:var(--brand-soft);color:var(--brand-text);padding:9px 16px;border-radius:12px}
+.copy{font:700 .9rem var(--f-display);background:transparent;color:var(--brand-text);border:2px solid var(--brand);border-radius:999px;padding:8px 16px;cursor:pointer}
+.copy:hover{background:var(--brand-soft)}
+.social{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;list-style:none;padding:0}
+.social a{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:999px;background:var(--surface);border:2px solid var(--line);color:var(--ink);text-decoration:none;font:700 1rem var(--f-display)}
+.social a:hover{border-color:var(--brand)}
+.social a::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c,var(--brand))}
+.status{min-height:1.6em;font-size:.95rem;color:var(--muted)}
+
+
+/* documents */
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:36px}
+.doc{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--c,var(--brand));border-radius:18px;padding:24px;min-width:0}
+.doc h3{font-size:1.15rem}
+.doc .meta{font-size:.9rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.doc .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:12px}
+.doc .btn{padding:9px 18px;font-size:.92rem}
+.btn-ghost{border-color:var(--brand);color:var(--brand-text);background:transparent}
+.btn-ghost:hover{background:var(--brand-soft)}
+
+/* feature video */
+.feature{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center;margin-top:36px;background:var(--bg);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,40px)}
+@media(min-width:760px){.feature{grid-template-columns:minmax(0,1fr) 300px;gap:48px}}
+.feature h3{font-size:clamp(1.3rem,3vw,1.8rem);margin:6px 0 10px}
+.feature p{color:var(--muted)}
+.feature video{width:100%;max-width:300px;aspect-ratio:9/16;border-radius:20px;background:#0b1a20;justify-self:center;display:block}
+
+.help{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+.help div{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--sun);border-radius:16px;padding:18px 20px}
+.help b{display:block;font:800 1.6rem var(--f-display);color:var(--brand-text);text-align:right;unicode-bidi:embed}
+.help span{display:block;color:var(--muted);font-size:.95rem;margin-top:4px}
+
+/* decades */
+.era{display:flex;align-items:center;gap:18px;margin-top:48px}
+.decade{font:800 clamp(1.5rem,4vw,2.3rem) var(--f-display);color:var(--brand-text)}
+.era .rule{flex:1;height:6px;border-radius:6px;background:linear-gradient(90deg,var(--brand),var(--coral),var(--sun),var(--orange),var(--leaf))}
+.tcs{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.tc{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--c,var(--brand));border-radius:16px;padding:18px 20px;min-width:0}
+.tc time{font:700 .9rem var(--f-display);color:var(--brand-text);font-variant-numeric:tabular-nums}
+.tc h3{font-size:1.1rem;margin:4px 0 6px}
+.tc p{color:var(--muted);font-size:.96rem;line-height:1.6}
+
+/* video gallery */
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:36px}
+.vcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.vcard video{width:100%;aspect-ratio:9/16;background:#0b1a20;display:block}
+.vtxt{padding:18px 20px 22px}
+.vtxt h3{font-size:1.1rem;margin:2px 0 8px}
+.vtxt p{color:var(--muted);font-size:.95rem;line-height:1.6}
+
+/* conference */
+.conf{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;margin-top:36px;align-items:start}
+@media(min-width:900px){.conf{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px}}
+.player{aspect-ratio:16/9;width:100%;border:0;border-radius:20px;background:#0b1a20;display:block}
+.vidlink{display:inline-block;margin-top:12px;font-size:.95rem}
+.who h3{font-size:1.1rem;margin:0 0 12px}
+.who ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:8px}
+.who li{padding:10px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:1rem}
+.who li.star{background:var(--sun);border-color:var(--sun);color:#1b1b1b;font-weight:700}
+.who li small{display:block;color:var(--muted);font-size:.88rem}
+.who li.star small{color:#3a3a3a}
+
+footer{background:#12274F;color:#fff;border-top:8px solid;border-image:linear-gradient(90deg,#1768C9 0 20%,#E6317F 20% 40%,#FFC93C 40% 60%,#F7941D 60% 80%,#5CB82E 80% 100%) 1;padding-block:44px 52px;font-size:.95rem}
+footer .wrap{display:grid;gap:12px}
+footer b{font:800 1.3rem var(--f-display)}
+footer .social{margin:4px 0}
+footer .social a{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+footer .social a:hover{border-color:#FFC93C}
+footer p{opacity:.85;max-width:46em}
+footer .slogan{color:var(--sun);font:700 1.05rem var(--f-display);opacity:1}
+
+#hundred{border-top:1px solid var(--line)}
+.hcats{margin-top:32px;display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))}
+.hcat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 22px 14px;border-top:5px solid var(--c,var(--sun))}
+.hcat:nth-child(5n+2){--c:var(--coral)}.hcat:nth-child(5n+3){--c:var(--leaf)}.hcat:nth-child(5n+4){--c:var(--brand)}.hcat:nth-child(5n+5){--c:var(--orange)}
+.hcat h3{font-size:1.15rem;margin-bottom:10px}
+.hcat ol{margin:0;padding:0;list-style:none;counter-reset:n}
+.hcat li{position:relative;padding:9px 0 9px 0;padding-inline-start:2.6rem;border-top:1px dashed var(--line);font-size:.96rem;line-height:1.55}
+.hcat li::before{content:attr(data-n);position:absolute;inset-inline-start:0;top:9px;min-width:2rem;text-align:center;font:700 .78rem var(--f-display);background:var(--brand-soft);color:var(--brand-text);border-radius:999px;padding:2px 0}
+
+/* ---- design pass: livelier, less cluttered ---- */
+header{display:contents}
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px)}
+.nav{padding-block:10px;flex-wrap:nowrap}
+.brand{white-space:nowrap;font-size:1rem}
+.nav ul{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:4px 16px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px);mask-image:linear-gradient(90deg,transparent,#000 18px)}
+.nav ul::-webkit-scrollbar{display:none}
+.nav ul a{white-space:nowrap;font-size:.92rem}
+@media(max-width:760px){.nav{flex-direction:column;align-items:stretch;gap:6px}.nav ul{padding-block:2px}}
+.hero{background:radial-gradient(900px 380px at 85% 8%,color-mix(in srgb,var(--sun) 55%,transparent),transparent 70%),linear-gradient(180deg,var(--hero-a),var(--hero-b))}
+.hero h1{font-size:clamp(2.6rem,8.4vw,6rem);letter-spacing:-.01em}
+.hero h1 span{background:linear-gradient(90deg,var(--coral),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-block;background:var(--brand-soft);padding:4px 14px;border-radius:999px}
+h2::after{content:"";display:block;width:84px;height:7px;border-radius:7px;margin-top:14px;background:linear-gradient(90deg,var(--brand) 0 25%,var(--coral) 25% 50%,var(--sun) 50% 75%,var(--leaf) 75%)}
+.stats{gap:16px}
+.stat{border:0;border-radius:24px;padding:24px 22px;background:var(--c);color:#12274F;transition:transform .25s}
+.stat:hover{transform:translateY(-4px) rotate(-.6deg)}
+.stat:nth-child(2),.stat:nth-child(4){color:#fff}
+.stat span{color:inherit;opacity:.92}
+.stats-sec{padding-block:clamp(28px,5vw,52px) 0}
+.quote{background:linear-gradient(135deg,#1768C9,#124A9F);color:#fff;position:relative;overflow:hidden}
+.quote{border-inline-start:10px solid var(--sun)}
+.quote small{color:#cfe6ff}
+.pillar{transition:transform .25s,box-shadow .25s}
+.pillar:hover,.card:hover,.vcard:hover,.tc:hover{transform:translateY(-5px);box-shadow:0 14px 30px -14px rgba(18,39,79,.35)}
+.card,.tc,.vcard{transition:transform .25s,box-shadow .25s}
+.card{border-top:5px solid var(--c,var(--brand))}
+.grid .card:nth-child(5n+1){--c:var(--sun)}.grid .card:nth-child(5n+2){--c:var(--coral)}.grid .card:nth-child(5n+3){--c:var(--leaf)}.grid .card:nth-child(5n+4){--c:var(--brand)}.grid .card:nth-child(5n+5){--c:var(--orange)}
+.more{display:flex;justify-content:center;margin-top:20px}
+.tcs[data-collapsed] .tc[hidden]{display:none}
+/* dark conference */
+#conference.dark{background:linear-gradient(160deg,#0C1F45,#12306A 60%,#1A2B6B);color:#fff;border:0}
+#conference.dark .eyebrow{background:rgba(255,201,60,.18);color:var(--sun)}
+#conference.dark .sub,#conference.dark .who h3{color:#c7d9f5}
+#conference.dark .who li{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff}
+#conference.dark .who li small{color:#b8cdee}
+#conference.dark .who li.star{background:var(--sun);color:#1b1b1b}
+#conference.dark .who li.star small{color:#3a3a3a}
+#conference.dark a{color:var(--sun)}
+#conference.dark .chip{color:#1b1b1b}
+#conference.dark .note{color:#c7d9f5}
+/* 100 points as accordion */
+.hcats{grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));align-items:start;gap:14px}
+details.hcat{padding:0;overflow:hidden}
+details.hcat summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:18px 20px}
+details.hcat summary::-webkit-details-marker{display:none}
+details.hcat summary h3{margin:0;flex:1;font-size:1.12rem}
+details.hcat .cnt{font:800 .85rem var(--f-display);background:var(--c);color:#12274F;border-radius:999px;padding:3px 12px}
+details.hcat:nth-child(5n+2) .cnt,details.hcat:nth-child(5n+4) .cnt{color:#fff}
+details.hcat summary::after{content:"+";font:700 1.5rem/1 var(--f-display);color:var(--brand-text);transition:transform .2s}
+details.hcat[open] summary::after{transform:rotate(45deg)}
+details.hcat ol{padding:0 20px 14px}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+.vfb{margin:8px 14px 0;font-size:.85rem}.vfb a{color:var(--brand-text)}.feature .vfb{margin:8px 0 0;justify-self:center}
+
+.why{background:linear-gradient(135deg,#FFEFB8,#FFD9EA 55%,#D5EBFF);color:#12274F;border:0;position:relative;overflow:hidden}
+.why .eyebrow{background:rgba(255,255,255,.7);color:#124A9F}
+.why h2{max-width:22ch;font-size:clamp(2rem,5.6vw,3.6rem)}
+.why .lead2{margin-top:22px;max-width:40em;font-size:clamp(1.1rem,2.4vw,1.35rem);line-height:1.75}
+.why .lead2+.lead2{margin-top:14px}
+.beliefs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:34px}
+.belief{background:rgba(255,255,255,.78);border-radius:22px;padding:24px 24px 22px;border-top:6px solid var(--c)}
+.belief b{display:block;font:800 1.5rem var(--f-display);margin-bottom:6px}
+.belief span{font-size:1rem;line-height:1.6;color:#2b4270}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .why{background:linear-gradient(135deg,#3a3010,#3a1730 55%,#10304f);color:#fff}:root:not([data-theme="light"]) .why .eyebrow{background:rgba(255,255,255,.15);color:var(--sun)}:root:not([data-theme="light"]) .belief{background:rgba(255,255,255,.1)}:root:not([data-theme="light"]) .belief span{color:#d6e4fb}}
+.aka{margin-top:12px;font-size:.92rem;color:var(--muted);max-width:40em}
+
+.gal{align-items:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:34px}
+.gal figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.gal figure:hover{transform:translateY(-5px) rotate(-.4deg);box-shadow:0 14px 30px -14px rgba(18,39,79,.35)}
+.gal img{display:block;width:100%;height:auto}
+.gal figcaption{padding:12px 16px 14px;font-size:.93rem;color:var(--muted)}
+
+.crit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:20px;margin-top:20px;align-items:start}
+.crit .card{border-top-color:var(--sun)}.crit .card+.card{border-top-color:var(--coral)}
+.crit h3{font-size:1.25rem;margin-bottom:10px}
+.crit ol{margin:12px 0 0;padding-inline-start:1.4rem;display:grid;gap:12px;color:var(--ink);font-size:.98rem;line-height:1.65}
+.crit ol li::marker{font-weight:800;color:var(--brand-text)}
+.gh{margin:52px 0 6px;font-size:1.5rem}
+details.certs{margin-top:16px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
+details.certs summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px 20px;font:700 1.15rem var(--f-display)}
+details.certs summary::-webkit-details-marker{display:none}
+details.certs summary::after{content:"+";margin-inline-start:auto;font:700 1.5rem/1 var(--f-display);color:var(--brand-text);transition:transform .2s}
+details.certs[open] summary::after{transform:rotate(45deg)}
+details.certs .cnt{font:800 .85rem var(--f-display);background:var(--sun);color:#12274F;border-radius:999px;padding:3px 12px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;padding:4px 20px 22px}
+.cgrid figure{margin:0;text-align:center}
+.cgrid img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.cgrid a:hover img{transform:scale(1.04);box-shadow:0 10px 24px -10px rgba(18,39,79,.45)}
+.cgrid figcaption{font-size:.85rem;color:var(--muted);margin-top:6px;line-height:1.4}
+.conf2{margin-top:64px}.conf2 .conf{margin-top:20px}.conf2 h3{font-size:clamp(1.2rem,3vw,1.6rem);margin-bottom:16px}
+</style>
+
+<link rel="canonical" href="https://childrights.github.io/">
+<link rel="alternate" hreflang="he" href="https://childrights.github.io/">
+<link rel="alternate" hreflang="en" href="https://childrights.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://childrights.github.io/">
+<meta property="og:url" content="https://childrights.github.io/">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NGO", "name": "התנועה לזכויות הילד והילדה", "alternateName": ["התנועה האזרחית לזכויות הילד","התנועה האזרחית לזכויות הילד והילדה","The Movement for Children's Rights"], "url": "https://childrights.github.io/", "logo": "https://childrights.github.io/media/og.jpg", "foundingDate": "2010-11-20", "foundingLocation": {"@type": "Place", "name": "ירושלים"}, "slogan": "הזכויות שלי, שלנו, שלכן, שלכם", "email": "tcmchildrights.il@gmail.com", "description": "תנועה אזרחית הפועלת למען זכויותיהם של ילדים, ילדות ובני נוער בישראל: חקיקה, הסברה, פרס \"מגן לילדים ולילדות\" וכנס שנתי ביום זכויות הילד והילדה הבינלאומי.", "areaServed": "IL", "inLanguage": ["he", "en"], "sameAs": ["https://www.facebook.com/childrights", "https://www.instagram.com/childrights.il", "https://www.threads.net/@childrights.il", "https://youtube.com/channel/UCOi1GnuAeMv6ZY_biIukL3g", "https://www.tiktok.com/@childrights.il", "https://x.com/childrightsil", "https://hoo.be/childrights.il", "https://hoo.be/childrights"]}</script>
+</head>
+<body>
+
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<header>
+  <div class="top"><div class="wrap">
+    <nav class="nav" aria-label="ניווט ראשי">
+      <a class="brand" href="#top"><i></i>התנועה לזכויות הילד והילדה</a>
+      <ul>
+        <li><a href="#vision">החזון</a></li>
+        <li><a href="#path">הדרך</a></li>
+        <li><a href="#why">למה</a></li>
+        <li><a href="#work">העשייה</a></li>
+        <li><a href="#hundred">100 נקודות</a></li>
+        <li><a href="#conference">הכנס</a></li>
+        <li><a href="#videos">סרטונים</a></li>
+        <li><a href="#gallery">כרזות</a></li>
+        <li><a href="#rights">זכויות</a></li>
+        <li><a href="#docs">מסמכים</a></li>
+        <li><a href="#award">הפרס</a></li>
+        <li><a href="#join">להצטרף</a></li>
+        <li><a href="#contact">צור קשר</a></li>
+        <li><a href="en/" hreflang="en" lang="en">English</a></li>
+      </ul>
+    </nav>
+  </div></div>
+  <div class="bannerwrap"><img class="banner" src="media/banner.jpg" width="1800" height="670" alt="התנועה לזכויות הילד והילדה: ילדים וילדות מחובקים על הדשא מביטים בכדור הארץ. לכל ילד ולכל ילדה, זכויות שוות, עתיד טוב יותר!"></div>
+  <div class="stripe"></div>
+  <div class="hero">
+  <div class="wrap">
+    <div class="hero-body" id="top">
+      <p class="kicker">מאז 20.11.2010 · ירושלים</p>
+      <h1>הזכויות שלי, שלנו, שלכן, <span>שלכם.</span></h1>
+      <p class="lead">התנועה לזכויות הילד והילדה פועלת כדי שכל ילד וילדה, ובנות ובני נוער, יישמעו, יהיו מוגנים ויגדלו בחברה שרואה אותם. בכנסת, במשרדי הממשלה, בבתי הספר וברשת.</p>
+      <p class="aka">בעבר נקראה גם: "התנועה האזרחית לזכויות הילד" ו"התנועה האזרחית לזכויות הילד והילדה".</p>
+      <div class="cta">
+        <a class="btn btn-sun" href="#join">להצטרף לעשייה</a>
+        <a class="btn btn-line" href="#path">הדרך שעשינו</a>
+      </div>
+      <ul class="social" id="social0" aria-label="הרשתות החברתיות של התנועה"></ul>
+    </div>
+  </div>
+  <svg class="chain" id="chain" viewBox="0 0 900 190" role="img" aria-label="שרשרת של ילדים וילדות בגילים שונים, אוחזים ידיים"></svg>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="stats-sec">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat" style="--c:var(--sun)"><b>2010</b><span>שנת ההקמה, בירושלים</span></div>
+      <div class="stat" style="--c:var(--coral)"><b>20.11</b><span>יום ההקמה, יום זכויות הילד והילדה הבינלאומי</span></div>
+      <div class="stat" style="--c:var(--leaf)"><b>1,000+</b><span>פרסומים, סרטונים, אירועים וקריאות לפעולה בדף התנועה</span></div>
+      <div class="stat" style="--c:var(--brand)"><b>41</b><span>זוכות וזוכים בפרס "מגן לילדים ולילדות" (2024 ו-2026)</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="vision">
+  <div class="wrap">
+    <p class="eyebrow">החזון</p>
+    <h2>חברה שבה כל ילד וילדה נשמעים</h2>
+    <p class="sub">אנחנו מאמינים שילדים וילדות אינם רק עתיד. הם אנשים עם זכויות עכשיו, וקולם צריך להישמע במקום שבו מתקבלות ההחלטות שנוגעות בחייהם.</p>
+    <div class="pillars">
+      <div class="pillar" style="--c:var(--sun)"><div class="dot"></div><h3>הזכות להישמע</h3><p>ילדות וילדים, בנות ובני נוער זכאים להביע את דעתם ושיקשיבו להם: בבית הספר, בכנסת ובכל מקום שמחליטים בו עליהם.</p></div>
+      <div class="pillar" style="--c:var(--coral)"><div class="dot"></div><h3>הזכות להיות מוגנים</h3><p>מחרמות, אלימות ובריונות, מניצול ופגיעה, ומאפליה. בכל מקום: ברשת, בכיתה ובבית.</p></div>
+      <div class="pillar" style="--c:var(--leaf)"><div class="dot"></div><h3>הזכות לגדול ולהתפתח</h3><p>ארוחה חמה, חינוך שווה, התאמות לילדות ולילדים עם מוגבלות, וסביבה שמקדמת אותם חברתית, רוחנית ומוסרית.</p></div>
+      <div class="pillar" style="--c:var(--orange)"><div class="dot"></div><h3>הזכות לשוויון</h3><p>כל ילדה, כל ילד וכל נער ונערה שווים בזכויותיהם, בלי אפליה בגלל מגדר, נטייה מינית, מוצא, דת או מוגבלות.</p></div>
+      <div class="pillar" style="--c:var(--brand)"><div class="dot"></div><h3>הזכות לחינוך</h3><p>חינוך חינם ואיכותי לכל ילדה וילד, שפותח דלתות ומאפשר לכל אחת ואחד לפרוח.</p></div>
+      <div class="pillar" style="--c:var(--sun)"><div class="dot"></div><h3>הזכות למשפחה ולזהות</h3><p>לגדול בבית חם, לשמור על הזהות, על השם ועל השורשים, ולהרגיש שייכים.</p></div>
+      <div class="pillar" style="--c:var(--coral)"><div class="dot"></div><h3>הזכות לפרטיות ולכבוד</h3><p>כבוד לכל ילדה וילד, להגנה על פרטיותם, גם ברשת, ולזכות להישכח.</p></div>
+      <div class="pillar" style="--c:var(--leaf)"><div class="dot"></div><h3>הזכות לשחק ולנוח</h3><p>זמן לשחק, ליצור ולצחוק. ילדות היא זמן יקר, והיא שייכת להם.</p></div>
+      <div class="pillar" style="--c:var(--orange)"><div class="dot"></div><h3>הזכות להתאמות</h3><p>ילדות וילדים עם מוגבלות זכאים להתאמות שמאפשרות להם להשתתף, ללמוד ולהתקדם בשוויון.</p></div>
+      <div class="pillar" style="--c:var(--brand)"><div class="dot"></div><h3>הזכות לבריאות</h3><p>גישה לטיפול, למשקפיים ולשירותי התפתחות, כדי שכל ילדה וילד יגדלו בריאים.</p></div>
+      <div class="pillar" style="--c:var(--sun)"><div class="dot"></div><h3>הזכות להשתתף בהחלטות</h3><p>ילדות, ילדים ובני נוער הם שותפות ושותפים בהחלטות שנוגעות בחייהם, בבית, בבית הספר ובקהילה.</p></div>
+      <div class="pillar" style="--c:var(--coral)"><div class="dot"></div><h3>הזכות לביטחון</h3><p>להרגיש בטוחים בבית, בדרך, בבית הספר ובמרחב הדיגיטלי, ולדעת שיש למי לפנות כשצריך עזרה.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="path">
+  <div class="wrap">
+    <p class="eyebrow">הדרך</p>
+    <h2>מ-2010 ועד היום</h2>
+    <p class="sub">אבני דרך מהעשייה של התנועה לאורך השנים.</p>
+    <div class="era"><span class="decade">שנות ה-2010</span><span class="rule"></span></div>
+    <ol class="tcs">
+      <li class="tc" style="--c:var(--sun)"><time>20.11.2010</time><h3>התנועה נולדת</h3><p>ביום זכויות הילד והילדה הבינלאומי, בירושלים, מתאגדים פעילות ופעילים למען ילדות וילדים. ביום זה מציינת התנועה את יום ההקמה שלה בכל שנה.</p></li>
+      <li class="tc" style="--c:var(--coral)"><time>דצמבר 2010</time><h3>זכויות הילד והילדה מאוירות לגיל הרך</h3><p>אלבום איורים דו-לשוני שמסביר לילדות ולילדים הקטנים ביותר את זכויותיהם, למשל "יש לי זכות לשחק".</p></li>
+      <li class="tc" style="--c:var(--leaf)"><time>2011–2012</time><h3>עומדים על חוק זכויות התלמיד</h3><p>התנועה מתנגדת לניסיונות לבטל את החוק, ועובדת מול משרד החינוך והפיקוח על זכויות התלמידים והתלמידות.</p></li>
+      <li class="tc" style="--c:var(--brand)"><time>דצמבר 2012</time><h3>הצהרת זכויות הילד והילדה בישראל</h3><p>עשר זכויות פשוטות וברורות: התפתחות, חיי משפחה, זהות, חינוך, פרטיות, הגנה מניצול ועוד.</p></li>
+      <li class="tc" style="--c:var(--orange)"><time>יוני 2014</time><h3>לצד ההורים, הילדות והילדים במחאת הסרדינים</h3><p>תמיכה במחאה על צפיפות בכיתות.</p></li>
+    </ol>
+    <div class="era"><span class="decade">שנות ה-2020</span><span class="rule"></span></div>
+    <ol class="tcs">
+      <li class="tc" style="--c:var(--sun)"><time>2023–2025</time><h3>הפעילות גדלה</h3><p>מ-23 פרסומים בדף התנועה ב-2023 ל-238 ב-2024 ול-340 ב-2025: קריאות לפעולה, עצומות, תוכניות פעולה, אירועים וסרטוני הסברה.</p></li>
+      <li class="tc" style="--c:var(--coral)"><time>נובמבר 2023 – 2024</time><h3>ספר במתנה לילדות ולילדים שאיבדו</h3><p>התנועה מקדמת את הספר "סוד האגם הקסום", שחולק במתנה לילדות ולילדים שאיבדו קרוב במלחמה ולעמותות שמלוות יתומים ויתומות.</p></li>
+      <li class="tc" style="--c:var(--leaf)"><time>2023–2024</time><h3>להחזיר את הילדות והילדים החטופים</h3><p>פוסטים וקריאות לשחרור הילדות והילדים החטופים בעזה ולהחזרתם הביתה.</p></li>
+      <li class="tc" style="--c:var(--brand)"><time>יוני 2024</time><h3>דיון בכנסת על תקציבים ליתומים וליתומות</h3><p>התנועה נאבקת יחד עם אלמנות צה"ל וארגונים נוספים להשיג תקציבים, בדיון בוועדה לקידום מעמד האישה ושוויון מגדרי.</p></li>
+      <li class="tc" style="--c:var(--orange)"><time>יולי 2024</time><h3>פיקוח מורחב על זכויות תלמידים</h3><p>שר החינוך הסכים להרחיב את הפיקוח על זכויות התלמידים והתלמידות, כדי לטפל בפניות על אלימות, אפליה ופגיעה בזכויות. בשנת 2025 הפך הפיקוח ל"היחידה לזכויות התלמידים והתלמידות ושוויון בין המינים" במשרד החינוך, עם צוות גדול יותר.</p></li>
+      <li class="tc" style="--c:var(--sun)"><time>יולי 2024</time><h3>חקיקה נגד פגיעות מיניות בילדות ובילדים</h3><p>התנועה גיבשה והצטרפה לחקיקה נרחבת בכנסת למיגור הפדופיליה, בדגש על חובת דיווח.</p></li>
+      <li class="tc" style="--c:var(--coral)"><time>יולי – נובמבר 2024</time><h3>הפרס הראשון וכנס שנתי</h3><p>בקיץ 2024 יוצא לדרך הפרס "מגן לילדים ולילדות", ובנובמבר מתקיים הכנס הראשון בזום, בהשתתפות ח"כ אושר שקלים, ארגון "בטרם" והסופרת מירב סלע.</p></li>
+      <li class="tc" style="--c:var(--leaf)"><time>דצמבר 2024</time><h3>נרות חנוכה של זכויות</h3><p>סדרת פוסטים בימי חנוכה שמסבירה זכויות: משקפיים חינם עד גיל 7, חינוך חינם מגיל 3 וזכויות נוער עובד.</p></li>
+      <li class="tc" style="--c:var(--brand)"><time>פברואר 2025</time><h3>שמאל, מרכז וימין נגד חרמות</h3><p>מסר משותף: "אומרים ביחד לא לחרמות, לאלימות ולבריונות ברשת ובחיים", עם קריאה לדיבור, להכלה ולסובלנות.</p></li>
+      <li class="tc" style="--c:var(--orange)"><time>מרץ – אפריל 2025</time><h3>תוכניות פעולה ומכתבי עמדה</h3><p>תוכנית למניעת חרמות, אלימות ובריונות, ותוכנית למציאת ילדות, ילדים ונוער נעדרים.</p></li>
+      <li class="tc" style="--c:var(--sun)"><time>מאי 2025</time><h3>"איפה היימנוט?"</h3><p>קמפיין למציאת היימנוט קסאו, סרטון מהכותל עם ח"כ נאור שירי ועצרת מול הכנסת, ובהמשך עצומה ודוכן הסברה בפסטיבל צפת.</p></li>
+      <li class="tc" style="--c:var(--coral)"><time>25.6.2025</time><h3>"והילדה"</h3><p>בהצבעה דמוקרטית של החברים והחברות, רוב גדול בוחר להוסיף את "והילדה" לשם התנועה: "התנועה לזכויות הילד והילדה". שמותיה הקודמים: "התנועה האזרחית לזכויות הילד" ו"התנועה האזרחית לזכויות הילד והילדה".</p></li>
+      <li class="tc" style="--c:var(--leaf)"><time>12.9.2025</time><h3>אירוע בסינמטק תל אביב</h3><p>הקרנה ושיחה ביום הבינלאומי למניעת אובדנות, בשיתוף הסינמטק ועמותת "בשביל החיים".</p></li>
+      <li class="tc" style="--c:var(--brand)"><time>26.9.2025</time><h3>גם זכויות ההורים</h3><p>התנועה מפרסמת מחדש את הצהרת זכויות הילד והילדה, ולצדה הצהרת זכויות ההורה, הכוללת את האחריות להגן על הילד והילדה ולייצג אותם.</p></li>
+      <li class="tc" style="--c:var(--orange)"><time>אוקטובר – נובמבר 2025</time><h3>הציבור בוחר את הזוכים</h3><p>המלצות מהציבור, ואחר כך הצבעה של חברות וחברי התנועה שבוחרים את זוכות וזוכי הפרס.</p></li>
+      <li class="tc" style="--c:var(--sun)"><time>יולי 2026</time><h3>קוראים לעצור את הרפורמה בהסכם הניידות</h3><p>מכתב עמדה בשם ילדות וילדים עם מוגבלות בניידות, בשיתוף משה רוטמן, חבר בתנועה, וסרטון הסברה.</p></li>
+      <li class="tc" style="--c:var(--coral)"><time>אוקטובר 2026</time><h3>עצומה להתאמות בבחינות</h3><p>עצומה ארצית שדורשת מבחינת משרד החינוך שקיפות ושמירה על התאמות לתלמידות ולתלמידים עם מוגבלות.</p></li>
+      <li class="tc" style="--c:var(--leaf)"><time>נובמבר 2026</time><h3>כנס שנתי וכנס המשך</h3><p>כנס בזום ב-19.11.2026 על עתיד הילדות והילדים, שוויון והזדמנויות, וחלוקת הפרס. שבוע לאחר מכן, ב-26.11.2026, כנס המשך על זכויות תלמידים ותלמידות ושוויון בין המינים במוסדות החינוך.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <p class="eyebrow">למה אנחנו עושים את זה</p>
+    <h2>כי אנחנו מאמינים בעתיד של הילדות והילדים שלנו</h2>
+    <p class="lead2">כל ילדה וכל ילד נולדים עם כוחות, חלומות וקול משלהם. מגיע להם מבוגרים שמקשיבים להם, מגינים עליהם ומאמינים בהם, כל יום מחדש.</p>
+    <p class="lead2">אנחנו רוצים שכל ילדה וכל ילד ירגישו בטוחים בבית, בבית הספר וברשת. שידעו שיש מי שרואה אותם ושומע אותם, ושלא יישארו לבד כשקשה.</p>
+    <p class="lead2">אנחנו מאמינים בילדות ובילדים, בבנות ובבני הנוער: ביכולת שלהם ללמוד, ליצור, לתקן ולהוביל. לכן אנחנו פועלים כדי שיקבלו הזדמנות שווה לגדול, ללמוד ולהגשים את עצמם. הכוונה שלנו פשוטה וטובה: לעזור לכל ילדה ולכל ילד, ולהאמין בהם.</p>
+    <div class="beliefs">
+      <div class="belief" style="--c:var(--sun)"><b>מקשיבים</b><span>לכל ילדה וילד, לכל בת ובן נוער, כי לקול שלהם יש משמעות.</span></div>
+      <div class="belief" style="--c:var(--coral)"><b>מגינים</b><span>עליהם מחרמות, מאלימות ומפגיעה, בבית הספר, ברחוב וברשת.</span></div>
+      <div class="belief" style="--c:var(--leaf)"><b>מאמינים</b><span>בהם, ביכולות שלהם ובעתיד שהם בונים. עתיד טוב יותר מתחיל בזה.</span></div>
+      <div class="belief" style="--c:var(--orange)"><b>עומדים לצדם</b><span>כשילדה או ילד צריכים עזרה, אנחנו שם: בקשה, פנייה, ליווי ותמיכה.</span></div>
+      <div class="belief" style="--c:var(--brand)"><b>נותנים הזדמנות</b><span>לכל ילדה וילד מגיעה הזדמנות שווה ללמוד, לצמוח ולהצליח, בלי קשר לרקע.</span></div>
+      <div class="belief" style="--c:var(--sun)"><b>מלמדים זכויות</b><span>כשילדות וילדים מכירים את הזכויות שלהם, הם יודעים לבקש, להגן ולדרוש.</span></div>
+      <div class="belief" style="--c:var(--coral)"><b>פועלים יחד</b><span>עם משפחות, מורות ומורים, ארגונים, נבחרות ונבחרי ציבור, כי ילדות וילדים הם אחריות של כולנו.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <p class="eyebrow">העשייה</p>
+    <h2>מה אנחנו עושים</h2>
+    <p class="sub">התנועה פועלת בחקיקה בכנסת, בשינוי תקנים במשרדי הממשלה, בשיתוף פעולה עם ארגונים ועמותות, בעצומות, באירועים ובהסברה. אלה חלק מההישגים:</p>
+    <div class="grid">
+      <article class="card"><span class="tag">חינוך</span><h3>ארוחות צהריים חמות בבתי הספר</h3><p>יחד עם שותפות ושותפים, ובהם ח"כ לשעבר רוחמה אברהם ועמותת ידיד. עצומה בנושא הגיעה לכ-10,000 חתימות.</p></article>
+      <article class="card"><span class="tag">חינוך</span><h3>הגנה על חוק זכויות התלמיד</h3><p>מניעת ביטול החוק, והרחבת הפיקוח. שר החינוך הסכים להרחיב את הפיקוח, ובשנת 2025 הוקמה במשרד החינוך "היחידה לזכויות התלמידים והתלמידות ושוויון בין המינים" עם צוות גדול יותר.</p></article>
+      <article class="card"><span class="tag">שוויון</span><h3>נגד אפליה</h3><p>שותפות בהרחבת איסור האפליה על תלמידים ותלמידות בשל מגדר או נטייה מינית.</p></article>
+      <article class="card"><span class="tag">הגנה</span><h3>ילדות וילדים בבית</h3><p>הצבת תנאים נוקשים יותר על הוצאת ילדים וילדות מבתים נורמטיביים.</p></article>
+      <article class="card"><span class="tag">חינוך</span><h3>ללמוד על זכויות</h3><p>החזרת שיעורי התקשורת הבין-אישית והשיעורים על אמנת זכויות הילד והילדה למערכת החינוך, ותקציבים לחינוך המיוחד.</p></article>
+      <article class="card"><span class="tag">הגנה</span><h3>נגד פגיעות מיניות בילדות ובילדים</h3><p>גיבוש חקיקה בכנסת בשיתוף חברות וחברי כנסת, ועצומה לשלול אפוטרופסות ממי שהורשע בעבירת מין נגד קטין.</p></article>
+    </div>
+        <h2 style="margin-top:72px;font-size:clamp(1.5rem,3.6vw,2.2rem)">עוד מהעשייה</h2>
+    <div class="grid">
+      <article class="card"><span class="tag">חינוך</span><h3>חינוך חינם באמת</h3><p>התנועה בעד ביטול תשלומי ההורים הנוספים ומימון החינוך על ידי המדינה, ומסבירה שלפי החוק החינוך חובה וחינם מגיל 3 עד כיתה י"ב.</p></article>
+      <article class="card"><span class="tag">שוויון</span><h3>שמאל, מרכז וימין אומרים ביחד: לא לחרמות</h3><p>מסר שחוצה מחנות פוליטיים, ובו קריאה לדיבור, להכלה ולסובלנות כלפי ילדות, ילדים ובנות ובני נוער.</p></article>
+      <article class="card"><span class="tag">היימנוט</span><h3>דוכן הסברה בפסטיבל צפת</h3><p>באוגוסט 2025 הוצב בעיר העתיקה דוכן הסברה למציאת היימנוט קסאו, בשיתוף מטה המאבק להשבתה, עם מתנדבות ומתנדבים שחילקו חומרי הסברה.</p></article>
+      <article class="card"><span class="tag">בריאות הנפש</span><h3>אירוע בסינמטק תל אביב</h3><p>הקרנת סרט ושיחה ביום הבינלאומי למניעת אובדנות, על דרכים לסייע למי שמתקשה להמשיך. האירוע התקיים בשיתוף הסינמטק ועמותת "בשביל החיים".</p></article>
+      <article class="card"><span class="tag">בטיחות</span><h3>מסרים שמצילים חיים</h3><p>תזכורות לא להשאיר ילדות וילדים ברכב, גם בחורף, ולשחות רק במקום שיש בו מציל. טביעה היא בין גורמי המוות המובילים בקרב ילדות וילדים.</p></article>
+      <article class="card"><span class="tag">סביבה</span><h3>ללמוד למחזר</h3><p>הסבר לילדות, לילדים ולהורים על ארבעת פחי המחזור: זכוכית, נייר, אריזות, ובגדים ונעליים.</p></article>
+      <article class="card"><span class="tag">הורים</span><h3>ריכוזי פעילויות לילדות ולילדים</h3><p>מקבצי קישורים לפעילויות במדע ובאמנות, למשל מופעים חינם אונליין של התזמורת הפילהרמונית ומאגר סרטים חינמי של משרד החינוך.</p></article>
+      <article class="card"><span class="tag">תלמידים</span><h3>פונים אלינו במייל</h3><p>תלמידות ותלמידים מוזמנים לפנות לתנועה במקרה של אלימות, בריונות, אפליה או כשצריך עזרה.</p></article>
+      <article class="card"><span class="tag">חינוך</span><h3>הפעלה בחגים ובפתיחת שנת הלימודים</h3><p>ברכות לילדות, לילדים, להורים ולצוותי החינוך בראשית כל שנת לימודים ובחגים.</p></article>
+    </div>
+    
+
+    <h2 style="margin-top:72px;font-size:clamp(1.5rem,3.6vw,2.2rem)">תוכניות פעולה</h2>
+    <div class="grid">
+      <article class="card"><span class="tag">תוכנית</span><h3>למציאת ילדות, ילדים ונוער נעדרים</h3><p>תוכנית פעולה ועצומה "להחזיר את היימנוט הביתה", לצד הפצת התרעות על ילדות, ילדים ונוער נעדרים.</p></article>
+      <article class="card"><span class="tag">תוכנית</span><h3>נגד חרמות, אלימות ובריונות</h3><p>תוכנית למניעה ברשת ובחיים, וסרטוני הסברה שמזמינים ילדות וילדים להגיד: "אני חבר/ה, אני לא מחרים/ה".</p></article>
+      <article class="card"><span class="tag">תוכנית</span><h3>ניידות לילדות ולילדים עם מוגבלות</h3><p>תוכנית פעולה והתנגדות לרפורמה שעלולה לפגוע בילדות ובילדים ובאנשים עם מוגבלות.</p></article>
+      <article class="card"><span class="tag">עצומה</span><h3>התאמות בבחינות לתלמידים עם מוגבלות</h3><p>עצומה ארצית שדורשת שקיפות, בחינה פרטנית של כל תלמידה ותלמיד ומניעת צמצום בהתאמות.</p></article>
+      <article class="card"><span class="tag">הסברה</span><h3>זכויות בשפה של ילדות וילדים</h3><p>סרטונים וסדרת פוסטים שמסבירים לילדות ולילדים על האמנה הבינלאומית לזכויות הילד והילדה, ועל חמישה דברים שחייבים להכיר מחוק זכויות התלמיד.</p></article>
+      <article class="card"><span class="tag">דמוקרטיה</span><h3>חברות וחברים מחליטים</h3><p>גם את שם התנועה וגם את זוכי הפרס קובעים החברים והחברות בהצבעה.</p></article>
+    </div>
+
+    <div style="margin-top:72px">
+      <p class="eyebrow">הצהרת זכויות הילד והילדה בישראל</p>
+      <h2 style="font-size:clamp(1.5rem,3.6vw,2.2rem)">מה מגיע לכל ילד וילדה</h2>
+      <div class="chips" aria-label="חלק מהזכויות בהצהרה">
+        <span class="chip" style="--c:var(--sun)">התפתחות</span><span class="chip" style="--c:#FFA89D">חיי משפחה</span><span class="chip" style="--c:#9BE0BC">זהות</span><span class="chip" style="--c:#9ADCEE">חינוך</span><span class="chip" style="--c:var(--sun)">פרטיות</span><span class="chip" style="--c:#FFA89D">הגנה מניצול</span><span class="chip" style="--c:var(--sun)">להישמע ולהביע דעה</span><span class="chip" style="--c:#FFA89D">שוויון ללא אפליה</span><span class="chip" style="--c:#9BE0BC">משחק ומנוחה</span><span class="chip" style="--c:#9ADCEE">בריאות וטיפול</span><span class="chip" style="--c:#FFA8C9">חינוך חינם</span><span class="chip" style="--c:var(--sun)">התאמות לילדות וילדים עם מוגבלות</span><span class="chip" style="--c:#FFA89D">ביטחון בבית, בבית הספר וברשת</span><span class="chip" style="--c:#9BE0BC">כבוד האדם</span><span class="chip" style="--c:#9ADCEE">חופש דת ואמונה</span><span class="chip" style="--c:#FFA8C9">הגנה מחרמות, מאלימות ומבריונות</span><span class="chip" style="--c:var(--sun)">תרבות, יצירה ופנאי</span><span class="chip" style="--c:#FFA89D">גדילה בבית חם</span><span class="chip" style="--c:#9BE0BC">ועוד</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="hundred">
+  <div class="wrap">
+    <p class="eyebrow">העשייה במספרים</p>
+    <h2>100 נקודות עשייה</h2>
+    <p class="sub">מבחר מפעילות התנועה לאורך השנים: יוזמות, הישגים והסברה למען ילדים, ילדות ובני נוער.</p>
+    <div class="hcats">
+<details class="hcat" open><summary><h3>זהות והקמה</h3><span class="cnt">13</span></summary><ol start="1">
+<li data-n="1">הוקמה ב-20.11.2010, יום זכויות הילד והילדה הבינלאומי, בירושלים, בידי פעילות ופעילים למען ילדים וילדות.</li>
+<li data-n="2">דף הפייסבוק פעיל מאוקטובר 2010 ומתעד יותר מאלף פריטי עשייה, ובהם תמונות, סרטונים, אירועים ופוסטי הסברה.</li>
+<li data-n="3">הסיסמה &quot;הזכויות שלי, שלנו, שלכן, שלכם&quot; מלווה את התנועה מימיה הראשונים ב-2010.</li>
+<li data-n="4">פרסום &quot;הצהרת זכויות הילד והילדה בישראל&quot;, עשר זכויות בהן התפתחות, חיי משפחה, זהות, חינוך ופרטיות (2012, ושוב ב-2025).</li>
+<li data-n="5">פרסום &quot;הצהרת זכויות ההורה בישראל&quot;, שכוללת את האחריות להגן על הילדים והילדות ולייצג אותם מול החברה (26.9.2025).</li>
+<li data-n="6">הוספת &quot;והילדה&quot; לשם התנועה ב-25.6.2025, בהצעה שעברה ברוב גדול בהצבעה דמוקרטית של חברות וחברי התנועה.</li>
+<li data-n="7">פעילות בלתי מפלגתית: התנועה פועלת עם חברות וחברי כנסת מכל קשת הציבור.</li>
+<li data-n="8">נוכחות בפייסבוק, אינסטגרם, טיקטוק, יוטיוב, תרדס ו-X, ובשני דפי hoo.be בעברית ובאנגלית.</li>
+<li data-n="9">שורה של דרכי פעולה: חקיקה בכנסת, שינוי תקנות, שיתוף פעולה עם ארגונים ומוסדות חינוך, ועדות, אירועים, עצומות, פגישות ומכתבים.</li>
+<li data-n="10">חזרה לפעילות מוגברת מ-2023: מאות פרסומים בשנה, ביניהם סרטונים, אירועים ותוכניות פעולה.</li>
+<li data-n="11">שנים ראשונות עתירות פעילות (2010–2014), עם עשרות פרסומים בשנה על זכויות ילדים וילדות.</li>
+<li data-n="12">השורה השנייה של הסיסמה: &quot;האחריות שלי, שלנו, שלכן, שלכם&quot;, מ-23.10.2010.</li>
+<li data-n="13">תיעוד חזותי עשיר: מאות תמונות, עשרות סרטונים ועשרות אירועים בדף.</li>
+</ol></details>
+<details class="hcat"><summary><h3>הישגים</h3><span class="cnt">13</span></summary><ol start="14">
+<li data-n="14">החזרת הארוחות החמות לבתי הספר, יחד עם ח&quot;כ לשעבר רוחמה אברהם, הפעילה החברתית היידי מוזס ועמותת ידיד.</li>
+<li data-n="15">עצומת הארוחות החמות, שעליה חתמו כ-10,000 תומכות ותומכים.</li>
+<li data-n="16">מניעת ביטול חוק זכויות התלמיד, שמגן על תלמידים ותלמידות.</li>
+<li data-n="17">הרחבת הפיקוח על זכויות תלמידים ותלמידות: ובשנת 2025 הפך הפיקוח ל"היחידה לזכויות התלמידים והתלמידות ושוויון בין המינים" במשרד החינוך, עם צוות גדול יותר.</li>
+<li data-n="18">שותפות בהרחבת איסור האפליה על תלמידים ותלמידות בשל מגדר או נטייה מינית.</li>
+<li data-n="19">הצבת תנאים נוקשים יותר על הוצאת ילדים וילדות מהבית.</li>
+<li data-n="20">פעילות להשגת תקציבים למשרד החינוך ולחינוך המיוחד.</li>
+<li data-n="21">החזרת שיעורי התקשורת הבין-אישית והשיעורים על אמנת זכויות הילד והילדה למערכת החינוך.</li>
+<li data-n="22">תמיכה בהעלאת קצבת הנכות.</li>
+<li data-n="23">שיתוף פעולה עם משרד החינוך בנושא הפיקוח על זכויות תלמידים ותלמידות מאז 2011.</li>
+<li data-n="24">פרויקט ארוחות חמות כבר ב-2011, שממנו התפתחה העשייה בנושא.</li>
+<li data-n="25">גיבוש חקיקה נרחבת למיגור פגיעות מיניות בילדים ובילדות, והצטרפות אליה (יולי 2024), בדגש על חובת דיווח.</li>
+<li data-n="26">קידום תקציבים ליתומים וליתומות ולאלמנות, בדיון בכנסת בוועדה לקידום מעמד האישה ושוויון מגדרי (יוני 2024).</li>
+</ol></details>
+<details class="hcat"><summary><h3>פרס &quot;מגן לילדים ולילדות&quot;</h3><span class="cnt">8</span></summary><ol start="27">
+<li data-n="27">הקמת פרס ההוקרה &quot;מגן לילדים ולילדות&quot; (הוכרז ב-15.7.2024), שמודה לפעילות ולפעילים למען ילדים וילדות.</li>
+<li data-n="28">אירוע הענקת הפרס הראשון בזום ב-21.11.2024, שבו נקרא מכתב של נשיא המדינה יצחק הרצוג.</li>
+<li data-n="29">זוכות וזוכים מכל קשת הציבור: חברות וחברי כנסת, ארגונים, סופרות ופעילות ופעילים.</li>
+<li data-n="30">שישה קריטריונים כתובים לזכייה, ובהם חקיקה, כתיבה ומחקר, שיתוף פעולה עם גופים ועמותות.</li>
+<li data-n="31">בחירה דמוקרטית של זוכות וזוכים לשנת 2025: המלצות מהציבור והצבעה של חברות וחברי התנועה.</li>
+<li data-n="32">ערך השקיפות: פרטי הפרס, הקריטריונים והתעודה פתוחים לציבור.</li>
+<li data-n="33">הפרס מעודד ומחזק פעילות למען ילדים וילדות ומחגג הצלחות.</li>
+<li data-n="34">2026: הענקת תעודות הערכה לשש-עשרה זוכות וזוכים נוספים.</li>
+</ol></details>
+<details class="hcat"><summary><h3>כנסים ואירועים</h3><span class="cnt">12</span></summary><ol start="35">
+<li data-n="35">כנס שנתי בזום ליום זכויות הילד והילדה הבינלאומי: 2024, 2025 ו-2026.</li>
+<li data-n="36">כנס 2026 (19.11.2026) בהשתתפות נשיא המדינה יצחק הרצוג, חברות וחברי כנסת ונציגות ונציגי ארגונים, וההקלטה פורסמה ביוטיוב.</li>
+<li data-n="37">כנס 2026 עסק בחינוך מיוחד, תנועות נוער, אלימות, חרמות ובריונות, ילדים וילדות נעדרים, צמצום מספר התלמידים בכיתה והזכות להישכח ברשת.</li>
+<li data-n="38">כנס המשך ב-26.11.2026 לציון שבוע זכויות הילד והילדה הבינלאומי, בנושאי זכויות תלמידים ושוויון בין המינים.</li>
+<li data-n="39">כינוס &quot;בואו נדבר ביחד&quot; למימוש זכויותיהם של ילדים, ילדות ובני נוער (נובמבר 2024).</li>
+<li data-n="40">בכנס 2024 עלו נושאי סיוע לילדים וילדות שנפגעו ב-7 באוקטובר, חרמות, אלימות, בטיחות ותאונות דרכים.</li>
+<li data-n="41">תיעוד כנס יישום אמנת זכויות הילד &quot;צעדים לחברה לא אלימה&quot; באוניברסיטת תל אביב (נובמבר 2010).</li>
+<li data-n="42">תיעוד כנס &quot;ילדים ותקשורת&quot; בבאר שבע (2011).</li>
+<li data-n="43">אירוע למניעת אובדנות בסינמטק תל אביב, עם הקרנה ושיחה, בשיתוף עמותת &quot;בשביל החיים&quot; (ספטמבר 2025).</li>
+<li data-n="44">דוכן הסברה למציאת היימנוט קסאו בפסטיבל צפת, בעיר העתיקה, עם מתנדבות ומתנדבים (אוגוסט 2025).</li>
+<li data-n="45">פעילות מדי שנה ב-20 בנובמבר, יום זכויות הילד והילדה הבינלאומי.</li>
+<li data-n="46">ברכה לפתיחת שנת הלימודים לילדים, לילדות, להורים ולצוותי החינוך (2024 ו-2026), עם הזמנה לפנות לתנועה בעת צורך.</li>
+</ol></details>
+<details class="hcat"><summary><h3>תוכניות פעולה ועצומות</h3><span class="cnt">12</span></summary><ol start="47">
+<li data-n="47">תוכנית פעולה למציאת ילדים, ילדות ונוער נעדרים ונעדרות (יולי 2025).</li>
+<li data-n="48">תוכנית פעולה למניעת חרמות, אלימות ובריונות ברשת ובחיים (מרץ 2025).</li>
+<li data-n="49">תוכנית פעולה להסכם הניידות, שמגינה על ילדים וילדות עם מוגבלות, בהשתתפות משה רוטמן, חבר בתנועה.</li>
+<li data-n="50">סרטון שמסביר את חשיבות הרכב המותאם כ&quot;רגליים&quot; של ילדים וילדות עם מוגבלות בניידות.</li>
+<li data-n="51">סיור מקצועי בעקבות דיון בוועדה לפניות הציבור בכנסת, עם ארגונים, חברות אבזור רכב ונציגי משרד האוצר, ותודה על השיח וההקשבה (אוקטובר 2026).</li>
+<li data-n="52">עצומה ארצית לשמירה על זכויות תלמידים ותלמידות עם מוגבלות ועל ההתאמות בדרכי היבחנות (אוקטובר 2026).</li>
+<li data-n="53">שיתוף עצומה &quot;להחזיר את היימנוט הביתה&quot;.</li>
+<li data-n="54">שיתוף עצומה לכנסת הבאה לשלול אפוטרופסות ממי שהורשע בעבירת מין נגד קטינים וקטינות.</li>
+<li data-n="55">קמפיין &quot;איפה היימנוט?&quot; (מאי 2025): סרטון מהכותל עם ח&quot;כ נאור שירי.</li>
+<li data-n="56">עצרת מול הכנסת למען החזרת היימנוט קסאו (מרץ 2025), והפצת הקריאה לציבור כבר ביוני 2024.</li>
+<li data-n="57">סרטון עם ח&quot;כ ד&quot;ר צגה מלקה לצד קריאה למציאת ילדים וילדות נעדרים ונעדרות.</li>
+<li data-n="58">הפצת התרעות של המשטרה על ילדים, ילדות ובני נוער נעדרים ונעדרות, כדי שיימצאו מהר.</li>
+</ol></details>
+<details class="hcat"><summary><h3>נגד חרמות, אלימות ובריונות</h3><span class="cnt">9</span></summary><ol start="59">
+<li data-n="59">קמפיין נגד חרמות, אלימות ובריונות (אוקטובר 2024 עד פברואר 2025).</li>
+<li data-n="60">דרישה לקמפיין מודעות ממשלתי ברשת ובטלוויזיה ולחוזר מנכ&quot;ל בנושא.</li>
+<li data-n="61">פרסום רשימת קווי סיוע לתלמידים ולתלמידות, וקישור להפניה לממונה על חוק זכויות התלמיד במשרד החינוך.</li>
+<li data-n="62">מסר חוצה מחנות: &quot;שמאל, מרכז וימין אומרים ביחד לא לחרמות, לאלימות ולבריונות ברשת ובחיים&quot; (פברואר 2025).</li>
+<li data-n="63">קריאה להורים, לצוותי חינוך ולילדים וילדות לדבר על בריונות ולבטל חרמות.</li>
+<li data-n="64">סרטון עם ח&quot;כ אושר שקלים: &quot;חרם זה לא הפיתרון, שיחה זה הפיתרון&quot;.</li>
+<li data-n="65">סרטון נגד אלימות מינית כלפי ילדות וילדים, עם הסבר על מה אפשר לעשות.</li>
+<li data-n="66">הגברת מסרים של &quot;אפס סובלנות&quot; לאלימות מילולית ולבריונות ברשת.</li>
+<li data-n="67">פוסטי זיכרון ומודעות שמזכירים כמה חרמות פוגעים בילדים ובילדות.</li>
+</ol></details>
+<details class="hcat"><summary><h3>הסברה וחינוך לזכויות</h3><span class="cnt">13</span></summary><ol start="68">
+<li data-n="68">סרטוני הסברה לילדים, לילדות ולבני נוער על האמנה הבינלאומית לזכויות הילד והילדה (יולי 2026).</li>
+<li data-n="69">סרטון &quot;חמישה דברים שחייבים להכיר&quot; על חוק זכויות התלמיד (יולי ואוגוסט 2026).</li>
+<li data-n="70">סדרת פוסטים על זכויות ספציפיות, בשפה שפונה ישירות לילדים ולילדות, כמו חופש הדת והאמונה.</li>
+<li data-n="71">סדרת &quot;נרות חנוכה&quot;: משקפיים חינם עד גיל 7, חינוך חינם מגיל 3 עד 18, וזכויות נוער עובד ונוערת עובדת.</li>
+<li data-n="72">פוסט על הזכות לחינוך חינם, עם תמיכה בביטול תשלומי הורים (ספטמבר 2026).</li>
+<li data-n="73">הסבר על האמנה הבינלאומית: שוויון, טובת הילד והילדה, חיים והתפתחות והשתתפות בהחלטות (ספטמבר 2025).</li>
+<li data-n="74">הסבר על מקור יום זכויות הילד והילדה הבינלאומי, מהחלטת האו&quot;ם ב-1954.</li>
+<li data-n="75">אלבום &quot;זכויות הילד מאוירים לגיל הרך&quot;, עם איורים דו-לשוניים כמו &quot;יש לי זכות לשחק&quot; (דצמבר 2010).</li>
+<li data-n="76">הפצת עדכוני משרד החינוך על ציוני מגן, על הזכות לערער ועל שבוע זכויות הילד והילדה.</li>
+<li data-n="77">חינוך סביבתי: הסבר לילדים, לילדות ולהורים על ארבעת פחי המחזור.</li>
+<li data-n="78">מסרי בטיחות: לא להשאיר ילדים וילדות ברכב, ולשחות רק במקום שיש בו מציל.</li>
+<li data-n="79">מידע להורים ולהורות בחירום: מספרי טלפון, תוכן חינמי ויעוץ.</li>
+<li data-n="80">ריכוזי פעילויות לילדים ולילדות: מדע, אמנות, מוזיקה ומוזיאונים, חלקם חינם.</li>
+</ol></details>
+<details class="hcat"><summary><h3>שותפות, קהילה ותודה</h3><span class="cnt">20</span></summary><ol start="81">
+<li data-n="81">שיתוף פעולה עם ח&quot;כ קטי שטרית, ובהם ברכה על בחירתה ליושבת ראש הוועדה לזכויות הילד (אוגוסט 2025).</li>
+<li data-n="82">ספרים לילדים וילדות שאיבדו קרובים: &quot;סוד האגם הקסום&quot; חולק במתנה לילדים ולילדות ולעמותות אל&quot;ה וחמניות.</li>
+<li data-n="83">חברות התנועה מירב סלע ושירה כהן תורמות אלפי ספרים ליתומים וליתומות.</li>
+<li data-n="84">400 ספרים לעמותת &quot;אבני דעת&quot; שמסייעת ליתומים וליתומות (אוגוסט 2025).</li>
+<li data-n="85">&quot;חודש המחמאות&quot;: אתגר מחמאות יומי באוגוסט 2025, ביוזמת ישראל בולטון, חבר בתנועה, אביו של מנדי בולטון ז&quot;ל.</li>
+<li data-n="86">שבח לגננת שהכניסה ילדים וילדות למקלט בזמן (נובמבר 2024).</li>
+<li data-n="87">הצדעה לבוגרות ולבוגרים מצטיינים ולילדים וילדות מצוינים.</li>
+<li data-n="88">הפצת ידיעות על דיון בוועדת הבריאות בנושא שירותי התפתחות הילד והילדה (מאי 2025).</li>
+<li data-n="89">תמיכה במחאת הסרדינים של הורים על צפיפות בכיתות (יוני 2014).</li>
+<li data-n="90">תמיכה ביוזמת &quot;ילדים למען ילדים&quot; בהובלת נוער, שהעלתה את מצב הילדים והילדות בישראל לסדר היום.</li>
+<li data-n="91">ברכה לג&#x27;ודי שלום ניר-מוזס על בחירתה ליו&quot;ר יוניסף ישראל (ינואר 2011).</li>
+<li data-n="92">קריאה לעשיית טוב לילדים ולילדות בארץ ובעולם, על בסיס אמנת האו&quot;ם.</li>
+<li data-n="93">קריאה להשאיר ילדים וילדות מחוץ למלחמות.</li>
+<li data-n="94">הכרה בעבודה של אחרים: הפצת מחקרים ודוחות על מצב הילדים והילדות, כמו דו&quot;ח העוני של עמותת &quot;לתת&quot;.</li>
+<li data-n="95">ביקור יו&quot;ר התנועה בהולנד, בקשרי חוץ למען זכויות ילדים וילדות.</li>
+<li data-n="96">הפצת כתבות ומידע על דיוני ועדות הכנסת בנושא התפתחות הילד והילדה.</li>
+<li data-n="97">נוכחות בוועדות הכנסת: יו&quot;ר התנועה מופיע בפרוטוקולים כיו&quot;ר התנועה האזרחית לזכויות הילד.</li>
+<li data-n="98">הצבעה בוועדת הכנסת (יוני 2024) על חשיבות העברת תקציבים ליתומים וליתומות, כדי לשמור על הנוער.</li>
+<li data-n="99">הפצת דברי נשיאת בתי משפט השלום לנוער על מחיר המלחמה לילדים, לילדות ולנוער, כדי להעלות מודעות.</li>
+<li data-n="100">הפצת מסרים של מנהל השדולה למניעת פגיעות מיניות בכנסת.</li>
+</ol></details>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="conference">
+  <div class="wrap">
+    <p class="eyebrow">הכנס השנתי</p>
+    <h2>כנס יום זכויות הילד והילדה</h2>
+    <p class="sub">בכל שנה, סביב יום זכויות הילד והילדה הבינלאומי, התנועה מקיימת כנס בזום עם נשיא המדינה, חברות וחברי כנסת, נציגות ונציגי ארגונים ופעילות ופעילים למען ילדות וילדים. הכנס בהנחיית יו"ר התנועה, בן שטייג.</p>
+    <div class="conf">
+      <div>
+        <iframe class="player" src="https://www.youtube-nocookie.com/embed/ypTqbsTZ7u0" title="הכנס ליום זכויות הילד והילדה" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <a class="vidlink" href="https://www.youtube.com/watch?v=ypTqbsTZ7u0" target="_blank" rel="noopener">אם הסרטון לא נטען, אפשר לצפות בו ביוטיוב</a>
+      </div>
+      <div class="who">
+        <h3>משתתפות ומשתתפים בכנס</h3>
+        <ul>
+          <li class="star">נשיא המדינה יצחק הרצוג</li>
+          <li>ח"כ קטי שטרית</li>
+          <li>ח"כ לימור סון הר מלך</li>
+          <li>ח"כ אלי דלל</li>
+          <li>ליאת אלרט<small>"כנפיים של קרמבו"</small></li>
+          <li>נעם וילדר<small>המועצה לשלום הילד</small></li>
+          <li>ישראל בולטון<small>חבר בתנועה, "החברים של מנדי"</small></li>
+        </ul>
+        <h3>על מה דיברו</h3>
+        <div class="chips" style="margin-top:0">
+          <span class="chip" style="--c:var(--sun)">חינוך מיוחד</span><span class="chip" style="--c:#FFA8C9">תנועות נוער</span><span class="chip" style="--c:#9BE0BC">אלימות מינית ופיזית</span><span class="chip" style="--c:#9ADCEE">חרמות ובריונות</span><span class="chip" style="--c:var(--sun)">ילדות וילדים נעדרים</span><span class="chip" style="--c:#FFC48A">הזכות להישכח ברשת</span><span class="chip" style="--c:#9BE0BC">שלילת אפוטרופסות מהורה אלים</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="conf2">
+      <h3>כנס שבוע זכויות הילדים והילדות וחלוקת פרס "מגן לילדים ולילדות"</h3>
+      <div class="conf">
+        <div>
+          <iframe class="player" src="https://www.youtube-nocookie.com/embed/OAnhS0KJkqk" title="כנס שבוע זכויות הילדים והילדות וחלוקת פרס מגן לילדים ולילדות" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          <a class="vidlink" href="https://www.youtube.com/watch?v=OAnhS0KJkqk" target="_blank" rel="noopener">אם הסרטון לא נטען, אפשר לצפות בו ביוטיוב</a>
+        </div>
+        <div class="who">
+          <h3>משתתפות ומשתתפים בכנס</h3>
+          <ul>
+            <li>ח"כ אושר שקלים</li>
+            <li>גלי כהן<small>זמרת</small></li>
+            <li>מירב סלע<small>סופרת</small></li>
+            <li>אורלי סילבינגר<small>מנכ"לית ארגון "בטרם – בטיחות ילדים"</small></li>
+            <li>ליאת אבני<small>חברת התנועה</small></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="videos">
+  <div class="wrap">
+    <p class="eyebrow">סרטונים</p>
+    <h2>רואים וגם שומעים</h2>
+    <p class="sub">סרטונים של התנועה ושל שותפות ושותפים לדרך.</p>
+    <div class="vgrid">
+      <article class="vcard">
+        <video controls preload="none" playsinline poster="media/sexual-violence-poster.jpg" aria-label="סרטון: המאבק באלימות מינית כלפי ילדות וילדים"><source src="media/sexual-violence.mp4" type="video/mp4"></video>
+<p class="vfb"><a href="media/sexual-violence.mp4" target="_blank" rel="noopener">אם הסרטון לא מתנגן: פתיחה בחלון חדש</a></p>
+        <div class="vtxt"><span class="tag">הגנה</span><h3>המאבק באלימות מינית כלפי ילדות וילדים</h3><p>צפו בסרטון על המאבק באלימות מינית כלפי ילדות וילדים, ועל מה אפשר וצריך לעשות. ילדים וילדות זכאים לגדול בלי פחד.</p></div>
+      </article>
+      <article class="vcard">
+        <video controls preload="none" playsinline poster="media/missing-children-poster.jpg" aria-label="סרטון: למציאת היימנוט קסאו, עם חברת הכנסת ד&quot;ר צגה מלקה"><source src="media/missing-children.mp4" type="video/mp4"></video>
+<p class="vfb"><a href="media/missing-children.mp4" target="_blank" rel="noopener">אם הסרטון לא מתנגן: פתיחה בחלון חדש</a></p>
+        <div class="vtxt"><span class="tag">ילדות, ילדים ונוער נעדרים</span><h3>מחפשים את היימנוט קסאו, וכל ילדה וילד נעדרים</h3><p>סרטון קריאה למציאת היימנוט קסאו, עם חברת הכנסת ד"ר צגה מלקה. התנועה מקדמת תוכנית פעולה למציאת ילדות, ילדים ונוער נעדרים, בעבר, בהווה ובעתיד. מי שיש לה או לו מידע מוזמנת ומוזמן לפנות למשטרה.</p></div>
+      </article>
+      <article class="vcard">
+        <video controls preload="none" playsinline poster="media/anti-bullying-poster.jpg" aria-label="סרטון עם חבר הכנסת אושר שקלים: נגד חרמות, אלימות ובריונות"><source src="media/anti-bullying.mp4" type="video/mp4"></video>
+<p class="vfb"><a href="media/anti-bullying.mp4" target="_blank" rel="noopener">אם הסרטון לא מתנגן: פתיחה בחלון חדש</a></p>
+        <div class="vtxt"><span class="tag">נגד חרמות, אלימות ובריונות</span><h3>אומרים לא לחרמות, לאלימות ולבריונות, ברשת ובחיים</h3><p>סרטון עם חבר הכנסת אושר שקלים, כחלק מהמאבק בחרמות, באלימות ובבריונות ברשת ובחיים. המסר של התנועה לילדות ולילדים, ולבנות ובני הנוער: חרם זה לא הפתרון, שיחה זה הפתרון.</p></div>
+      </article>
+      <article class="vcard">
+        <video controls preload="none" playsinline poster="media/books-poster.jpg" aria-label="סרטון: מירב סלע ושירה כהן תורמות אלפי ספרים ליתומים ויתומות"><source src="media/books.mp4" type="video/mp4"></video>
+<p class="vfb"><a href="media/books.mp4" target="_blank" rel="noopener">אם הסרטון לא מתנגן: פתיחה בחלון חדש</a></p>
+        <div class="vtxt"><span class="tag">ספרים ליתומים ויתומות</span><h3>אלפי ספרים לילדות ולילדים שאיבדו</h3><p>חברות התנועה לזכויות הילד והילדה, מירב סלע ושירה כהן, תורמות אלפי ספרים ליתומים וליתומות. ספר טוב הוא חיבוק, ויכול להיות חבר לדרך.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <p class="eyebrow">מהשטח</p>
+    <h2>תמונות, כרזות והזמנות</h2>
+    <p class="sub">רגעים מההתנדבות והפעילות של התנועה, וכרזות והזמנות לכנסים ולימי הפעילות.</p>
+    <div class="gal">
+      <figure><img loading="lazy" src="media/gallery/volunteering.jpg" width="1000" height="750" alt="פעילות התנדבות של התנועה: מתנדב עם ארבע בנות, מחובקים וצוחקים"><figcaption>פעילות התנדבות של התנועה</figcaption></figure>
+      <figure><img loading="lazy" src="media/gallery/tirosh-shteig.jpg" width="540" height="720" alt="יו&quot;ר התנועה, בן שטייג, עם חברת הכנסת רונית תירוש"><figcaption>יו"ר התנועה, בן שטייג, עם חברת הכנסת רונית תירוש</figcaption></figure>
+      <figure><img loading="lazy" src="media/gallery/intl-day-20-11.jpg" width="720" height="900" alt="כרזה ליום זכויות הילד והילדה הבינלאומי, 20.11: ידיים של ילדות וילדים על דשא"><figcaption>יום זכויות הילד והילדה הבינלאומי, 20.11</figcaption></figure>
+      <figure><img loading="lazy" src="media/gallery/invite-2024-11.jpg" width="900" height="900" alt="הזמנה לכנס בזום ביום 21.11.2024 לציון שבוע זכויות הילדים והילדות"><figcaption>כנס בזום, 21.11.2024</figcaption></figure>
+      <figure><img loading="lazy" src="media/gallery/conference-invite.jpg" width="900" height="900" alt="הזמנה לכנס בזום לשבוע זכויות הילדים והילדות: ילדות וילדים מחובקים"><figcaption>הזמנה לכנס בזום לשבוע זכויות הילדים והילדות</figcaption></figure>
+      <figure><img loading="lazy" src="media/gallery/conference-2026-11-26.jpg" width="840" height="900" alt="הזמנה לכנס מיוחד בזום ב-26.11.2026 בשעה 18:00"><figcaption>כנס המשך בזום, 26.11.2026</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="rights">
+  <div class="wrap">
+    <p class="eyebrow">הזכויות שלכם</p>
+    <h2>כדאי לדעת: זכויות בקצרה</h2>
+    <p class="sub">מידע שהתנועה מפרסמת לילדות, לילדים, לבנות ולבני נוער ולהורים. המידע כללי; כדאי לוודא פרטים מול משרד החינוך או הגוף המוסמך.</p>
+    <div class="grid">
+      <article class="card"><span class="tag">בריאות</span><h3>משקפיים בחינם</h3><p>ילדות וילדים עד גיל 7 זכאים למשקפיים בחינם.</p></article>
+      <article class="card"><span class="tag">חינוך</span><h3>חינוך חינם מגיל 3 עד 18</h3><p>ועד גיל 21 בחינוך מיוחד. להורים יש זכות לבחור זרם חינוך ולדעת מהי תוכנית הלימודים.</p></article>
+      <article class="card"><span class="tag">נוער עובד</span><h3>זכויות בעבודה</h3><p>שכר מינימום לנוער, החזר נסיעות, ואיסור על קנסות ועל עונשים כספיים.</p></article>
+      <article class="card"><span class="tag">תלמידים</span><h3>הזכות לערער על ציון</h3><p>לתלמידות ולתלמידים יש זכות לערער על ציון, ויש ממונה על חוק זכויות התלמיד במשרד החינוך.</p></article>
+      <article class="card"><span class="tag">חרמות</span><h3>ממונה נגד חרמות בכל מוסד</h3><p>לפי חוק החרם, בכל מוסד חינוכי יש ממונה ייעודי למניעת חרמות וטיפול בהם.</p></article>
+      <article class="card"><span class="tag">אמנה</span><h3>האמנה הבינלאומית</h3><p>ישראל אימצה את האמנה בשנת 1990 ואישררה אותה ב-1991. עקרונותיה: שוויון, טובת הילד והילדה, חיים והתפתחות, והשתתפות ילדות וילדים בהחלטות.</p></article>
+    </div>
+    <h3 style="margin-top:56px;font-size:1.3rem">מספרי טלפון לעזרה</h3>
+    <div class="help">
+      <div><b dir="ltr">*6312</b><span>"קול לכולם": קו הסיוע לתלמידות ולתלמידים בנושא חרמות</span></div>
+      <div><b dir="ltr">*6552 · שלוחה 5</b><span>קו סיוע רגשי של השירות הפסיכולוגי הייעוצי</span></div>
+      <div><b dir="ltr">105</b><span>מוקד להגנה על ילדות, ילדים ונוער ברשת</span></div>
+      <div><b dir="ltr">100</b><span>משטרה: אם יש מידע על ילדה או ילד נעדרים</span></div>
+    </div>
+    <p class="note">המספרים הועתקו מפרסומי התנועה. בחירום תמיד פנו לגורמי החירום.</p>
+  </div>
+</section>
+
+<section class="band" id="docs">
+  <div class="wrap">
+    <p class="eyebrow">מסמכי עמדה ותוכניות</p>
+    <h2>לקרוא, להוריד ולהפיץ</h2>
+    <p class="sub">ארבעה מסמכים של התנועה, לצפייה בדפדפן או להורדה כקובץ PDF.</p>
+    <div class="docs">
+      <article class="doc" style="--c:var(--sun)"><h3>ילדות, ילדים ונוער נעדרות ונעדרים</h3><p class="meta">מטעם התנועה · 2 באפריל 2025 · 3 עמודים</p><p>קריאה לצעדים שיסייעו למצוא ילדות, ילדים ונוער נעדרים, בעבר, בהווה ובעתיד.</p><div class="acts"><a class="btn btn-brand" href="docs/missing-children-2025-04.pdf" target="_blank" rel="noopener">צפייה</a><a class="btn btn-ghost" href="docs/missing-children-2025-04.pdf" download>הורדה (PDF)</a></div></article>
+      <article class="doc" style="--c:var(--coral)"><h3>תוכנית פעולה למניעת חרמות, אלימות ובריונות ברשת ובחיים</h3><p class="meta">מטעם התנועה · מרץ 2025 · 5 עמודים</p><p>תוכנית לכלל מוסדות החינוך, שמתחילה בהגדלת המודעות לפתרונות הקיימים, ובהם קו הסיוע "קול לכולם".</p><div class="acts"><a class="btn btn-brand" href="docs/anti-bullying-plan-2025-03.pdf" target="_blank" rel="noopener">צפייה</a><a class="btn btn-ghost" href="docs/anti-bullying-plan-2025-03.pdf" download>הורדה (PDF)</a></div></article>
+      <article class="doc" style="--c:var(--leaf)"><h3>קריאה דחופה לעצירת הפגיעה בזכויות הילד והילדה: הרפורמה בהסכם הניידות</h3><p class="meta">מטעם התנועה · יולי 2026 · 3 עמודים</p><p>עמדת התנועה בשם ילדים וילדות עם מוגבלות בניידות, שעבורם הרכב המותאם הוא "הרגליים" שלהם. משה רוטמן, חבר בתנועה, שותף למסמך.</p><div class="acts"><a class="btn btn-brand" href="docs/mobility-reform-2026-07.pdf" target="_blank" rel="noopener">צפייה</a><a class="btn btn-ghost" href="docs/mobility-reform-2026-07.pdf" download>הורדה (PDF)</a></div></article>
+      <article class="doc" style="--c:var(--brand)"><h3>יציאת ישראל מארגון הבריאות העולמי</h3><p class="meta">מטעם התנועה · מרץ 2025 · 3 עמודים</p><p>מכתב עמדה של התנועה בנושא יציאת ישראל מארגון הבריאות העולמי.</p><div class="acts"><a class="btn btn-brand" href="docs/who-exit-2025-03.pdf" target="_blank" rel="noopener">צפייה</a><a class="btn btn-ghost" href="docs/who-exit-2025-03.pdf" download>הורדה (PDF)</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="award">
+  <div class="wrap award">
+    <div>
+      <p class="eyebrow">פרס "מגן לילדים ולילדות"</p>
+      <h2>מודים לאלה שמגינים</h2>
+      <p class="sub">בכל שנה, סביב יום זכויות הילד והילדה הבינלאומי, התנועה מעניקה תעודות הערכה והוקרה לפעילות ולפעילים, לארגונים ולנבחרות ונבחרי ציבור שפועלים למען ילדות וילדים. הזוכות והזוכים נבחרים מהמלצות הציבור ובהצבעת חברות וחברי התנועה.</p>
+      <p class="medal">
+        <svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="19" r="14" fill="#FFC83D"/><circle cx="23" cy="19" r="9" fill="none" stroke="#B8860B" stroke-width="2"/><path d="M14 30 10 44l8-4 4 5 2-14zM32 30l4 14-8-4-4 5-2-14z" fill="#F26B5B"/></svg>
+        <span>התעודות נחתמות בידי יו"ר התנועה, בן שטייג.</span>
+      </p>
+    </div>
+    <div class="card">
+      <div class="names">
+        <h3>הזוכים והזוכות בשנת 2026 (16)</h3>
+        <span>המועצה לשלום הילד</span><span>ורד וינדמן</span><span>כנפי דרור</span><span>יעקב סלע</span><span>ד"ר יצחק קדמן</span><span>כנפיים של קרמבו</span><span>ליאת אלרט</span><span>ח"כ לימור סון הר מלך</span><span>סינמטק תל אביב</span><span>עזר מציון</span><span>תנועת הצופים</span><span>תנועת עזרא</span><span>אלו"ט</span><span>ח"כ אלי דלל</span><span>בית איזי שפירא</span><span>בני עקיבא</span>
+        <h3>הזוכים והזוכות בשנת 2024 (25)</h3>
+        <span>נשיא המדינה יצחק הרצוג</span><span>מיכל הרצוג</span><span>מירב סלע</span><span>זבולון אורלב</span><span>איתן כבל</span><span>סילבן שלום</span><span>חיליק בר</span><span>ח"כ בועז טופורובסקי</span><span>ח"כ פנינה תמנו שטה</span><span>אורלי לוי-אבקסיס</span><span>זהבה גלאון</span><span>רוחמה אברהם</span><span>נעם אהרוני</span><span>בטרם – בטיחות ילדים</span><span>ח"כ אושר שקלים</span><span>הרב יעקב גלויברמן</span><span>ח"כ קטי שטרית</span><span>ד"ר דב בוריס חנין</span><span>פרופ' יפעת שאשא ביטון</span><span>טובה בן ארי</span><span>אילן גילאון</span><span>רונית תירוש</span><span>יהודית גידלי</span><span>יוסי שריד ז"ל</span><span>דבי ביטון</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="crit">
+      <div class="card">
+        <h3>קריטריונים לזכייה בפרס "מגן לילדים ולילדות"</h3>
+        <ol><li>השתתפות או כתיבה או לקיחת חלק לפחות באחת מהפעולות הבאות: חקיקת חוקים או שינוי תקנים במשרדי הממשלה, השתתפות בוועדות הכנסת, או השתתפות בפעילויות, התנדבויות, הפגנות, מחאות, כנסים, פגישות או אירועים לקידום זכויות הילדים והילדות.</li><li>כתיבה או השתתפות לפחות באחת מהפעולות הבאות: כתיבת מאמרים, נאומים, מחקרים, עבודות סמינריוניות, עבודות תזה, ספר, כתבה באמצעי התקשורת, פרסומים ברשתות החברתיות או כתיבת שירים שמקדמים את זכויות הילדים והילדות.</li><li>שניתנה או הוגשה המלצה או הגשת מועמדות, בעל פה או בכתב, עבור המועמד או המועמדת או הארגון לקבלת פרס "מגן לילדים ולילדות".</li><li>שהמועמד או המועמדת או הארגון לקבלת הפרס השתתפו, משתתפים או משתתפות, או שיתפו פעולה בכל דרך לפחות עם אחד מהגורמים הבאים: ארגונים ממשלתיים, ארגונים לא ממשלתיים, מועצות תלמידים ותלמידות, ארגוני צדקה, גיוס תרומות עבור ילדים וילדות, עמותות, מוסדות חינוך, תנועות אזרחיות, תנועות נוער או ועדי עובדים, עבור זכויות הילדים והילדות (בכל נושא ופעולה שקידמה את זכויות הילד בכל מקום ומדינה).</li><li>לתנועה לזכויות הילד והילדה ניתנת הזכות לבחור מועמדים, מועמדות וארגונים שהומלצו על ידי אחרים, שהגישו מועמדות עצמאית או שהומלצו על ידי חברי התנועה וידידיה. לתנועה לזכויות הילד והילדה יש הזכות לפסול מועמדים ומועמדות על רקע או חשד לעבירה על החוק, עבר פלילי או התבטאויות פוגעניות כלפי ילדים, ילדות, נשים ומיעוטים.</li><li>מועמדים ומועמדות לא יופלו על רקע זהותם וזהותן הלאומית, הדתית, העדתית, צבע עור, זהות מינית, גיל, מקום מגורים, ארץ לידה, דעה פוליטית, רקע חינוכי, משקל גוף, מראה חיצוני או מגדר, ויבחרו רק על פי מעשיהם ומעשיהן, דבריהם ודבריהן וכוונותיהם וכוונותיהן המוצהרות.</li></ol>
+      </div>
+      <div class="card">
+        <h3>ביטול קבלת התעודה לאחר הענקתה</h3>
+        <p>ביטול התעודה יתאפשר בתנאים הבאים:</p>
+        <ol><li>הרשעה בבית משפט בישראל או בכל מדינה אחרת.</li><li>תיעוד (תמונות או וידאו) של גילויי אלימות פיזית או מילולית כלפי ילדים, ילדות ובני ובנות אדם בכלל.</li><li>אמירה או כתיבה של דברי שקר בפני חברי התנועה או בפני הילדים, הילדות ושאר ארגוני החברה האזרחית.</li><li>כל הסעיפים הנ"ל, בכפוף לשיקול דעת חברי וחברות התנועה.</li></ol>
+      </div>
+    </div>
+    <h3 class="gh">התעודות שהוענקו</h3>
+    <details class="certs" open><summary>זוכים וזוכות 2026 <span class="cnt">16</span></summary><div class="cgrid"><figure><a href="media/awards/2026-01.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-01.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: המועצה לשלום הילד"></a><figcaption>המועצה לשלום הילד</figcaption></figure><figure><a href="media/awards/2026-02.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-02.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: ורד וינדמן"></a><figcaption>ורד וינדמן</figcaption></figure><figure><a href="media/awards/2026-03.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-03.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: כנפי דרור"></a><figcaption>כנפי דרור</figcaption></figure><figure><a href="media/awards/2026-04.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-04.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: יעקב סלע"></a><figcaption>יעקב סלע</figcaption></figure><figure><a href="media/awards/2026-05.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-05.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: ד&quot;ר יצחק קדמן"></a><figcaption>ד&quot;ר יצחק קדמן</figcaption></figure><figure><a href="media/awards/2026-06.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-06.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: כנפיים של קרמבו"></a><figcaption>כנפיים של קרמבו</figcaption></figure><figure><a href="media/awards/2026-07.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-07.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: ליאת אלרט"></a><figcaption>ליאת אלרט</figcaption></figure><figure><a href="media/awards/2026-08.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-08.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: ח&quot;כ לימור סון הר מלך"></a><figcaption>ח&quot;כ לימור סון הר מלך</figcaption></figure><figure><a href="media/awards/2026-09.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-09.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: סינמטק תל אביב"></a><figcaption>סינמטק תל אביב</figcaption></figure><figure><a href="media/awards/2026-10.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-10.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: עזר מציון"></a><figcaption>עזר מציון</figcaption></figure><figure><a href="media/awards/2026-11.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-11.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: תנועת הצופים"></a><figcaption>תנועת הצופים</figcaption></figure><figure><a href="media/awards/2026-12.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-12.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: תנועת עזרא"></a><figcaption>תנועת עזרא</figcaption></figure><figure><a href="media/awards/2026-13.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-13.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: אלו&quot;ט"></a><figcaption>אלו&quot;ט</figcaption></figure><figure><a href="media/awards/2026-14.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-14.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: ח&quot;כ אלי דלל"></a><figcaption>ח&quot;כ אלי דלל</figcaption></figure><figure><a href="media/awards/2026-15.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-15.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: בית איזי שפירא"></a><figcaption>בית איזי שפירא</figcaption></figure><figure><a href="media/awards/2026-16.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2026-16.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2026: בני עקיבא"></a><figcaption>בני עקיבא</figcaption></figure></div></details>
+    <details class="certs" open><summary>זוכים וזוכות 2024 <span class="cnt">20</span></summary><div class="cgrid"><figure><a href="media/awards/2024-01.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-01.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: הנשיא יצחק הרצוג"></a><figcaption>הנשיא יצחק הרצוג</figcaption></figure><figure><a href="media/awards/2024-02.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-02.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: מיכל הרצוג"></a><figcaption>מיכל הרצוג</figcaption></figure><figure><a href="media/awards/2024-03.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-03.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: מירב סלע"></a><figcaption>מירב סלע</figcaption></figure><figure><a href="media/awards/2024-04.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-04.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: זבולון אורלב"></a><figcaption>זבולון אורלב</figcaption></figure><figure><a href="media/awards/2024-05.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-05.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: איתן כבל"></a><figcaption>איתן כבל</figcaption></figure><figure><a href="media/awards/2024-06.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-06.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: סילבן שלום"></a><figcaption>סילבן שלום</figcaption></figure><figure><a href="media/awards/2024-07.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-07.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: חיליק בר"></a><figcaption>חיליק בר</figcaption></figure><figure><a href="media/awards/2024-08.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-08.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: ח&quot;כ בועז טופורובסקי"></a><figcaption>ח&quot;כ בועז טופורובסקי</figcaption></figure><figure><a href="media/awards/2024-09.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-09.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: ח&quot;כ פנינה תמנו שטה"></a><figcaption>ח&quot;כ פנינה תמנו שטה</figcaption></figure><figure><a href="media/awards/2024-10.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-10.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: אורלי לוי-אבקסיס"></a><figcaption>אורלי לוי-אבקסיס</figcaption></figure><figure><a href="media/awards/2024-11.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-11.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: זהבה גלאון"></a><figcaption>זהבה גלאון</figcaption></figure><figure><a href="media/awards/2024-12.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-12.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: רוחמה אברהם"></a><figcaption>רוחמה אברהם</figcaption></figure><figure><a href="media/awards/2024-13.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-13.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: נעם אהרוני"></a><figcaption>נעם אהרוני</figcaption></figure><figure><a href="media/awards/2024-14.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-14.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: בטרם – בטיחות ילדים"></a><figcaption>בטרם – בטיחות ילדים</figcaption></figure><figure><a href="media/awards/2024-15.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-15.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: ח&quot;כ אושר שקלים"></a><figcaption>ח&quot;כ אושר שקלים</figcaption></figure><figure><a href="media/awards/2024-16.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-16.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: הרב יעקב גלויברמן"></a><figcaption>הרב יעקב גלויברמן</figcaption></figure><figure><a href="media/awards/2024-17.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-17.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: ח&quot;כ קטי שטרית"></a><figcaption>ח&quot;כ קטי שטרית</figcaption></figure><figure><a href="media/awards/2024-18.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-18.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: ד&quot;ר דב בוריס חנין"></a><figcaption>ד&quot;ר דב בוריס חנין</figcaption></figure><figure><a href="media/awards/2024-19.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-19.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: פרופ&#x27; יפעת שאשא ביטון"></a><figcaption>פרופ&#x27; יפעת שאשא ביטון</figcaption></figure><figure><a href="media/awards/2024-20.jpg" target="_blank" rel="noopener"><img loading="lazy" src="media/awards/2024-20.jpg" width="565" height="800" alt="תעודת הוקרה של פרס מגן לילדים ולילדות 2024: טובה בן ארי"></a><figcaption>טובה בן ארי</figcaption></figure></div></details>
+  </div>
+</section>
+
+<section class="band" id="join">
+  <div class="wrap cols">
+    <div>
+      <p class="eyebrow">להצטרף</p>
+      <h2>כל אחד ואחת יכולים לעשות משהו</h2>
+      <p class="sub">ילדות וילדים נשמעים כשמספיק אנשים מקשיבים. הנה כמה דרכים להצטרף:</p>
+      <ul class="steps">
+        <li><i style="--c:var(--sun)"></i><div><b>לעקוב ולשתף</b><span>עקבו אחרי התנועה ברשתות והפיצו את הקריאות לפעולה שלה.</span></div></li>
+        <li><i style="--c:var(--coral)"></i><div><b>לחתום על עצומות</b><span>כל חתימה מראה לקובעי המדיניות שיש מי שרואה.</span></div></li>
+        <li><i style="--c:var(--leaf)"></i><div><b>להמליץ ולהצביע</b><span>המלצה על פעילה או פעיל, והצבעה על מי יקבל את הפרס.</span></div></li>
+        <li><i style="--c:var(--brand)"></i><div><b>לשמור על קשר</b><span>עקבו אחרי התנועה ברשתות החברתיות וכתבו לנו במייל.</span></div></li>
+      </ul>
+      <div class="cta"><a class="btn btn-brand" href="#contact">לרשתות ולמייל של התנועה</a></div>
+    </div>
+    <div id="contact">
+      <p class="eyebrow">צור קשר</p>
+      <h2>נשמח לשמוע</h2>
+      <p class="sub">פונים בנושא זכויות ילדות וילדים, תלמידות ותלמידים, בנות ובני נוער? רוצים להציע שיתוף פעולה או להמליץ על מועמד לפרס? כתבו לנו.</p>
+      <div class="mailrow"><span class="mail" id="mailText"></span><button class="copy" type="button" id="copyBtn">העתקת הכתובת</button></div>
+      <form id="contactForm" novalidate>
+        <div><label for="topic">במה אפשר לעזור?</label><select id="topic" name="topic"><option>פנייה כללית</option><option>רוצה להתנדב</option><option>המלצה על מועמד או מועמדת לפרס</option><option>שיתוף פעולה</option><option>תלמיד או תלמידה שזקוקים לעזרה</option></select></div>
+        <div><label for="nm">שם</label><input id="nm" name="nm" autocomplete="name"></div>
+        <div><label for="em">המייל שלך</label><input id="em" name="em" type="email" autocomplete="email" dir="ltr"></div>
+        <div><label for="msg">ההודעה</label><textarea id="msg" name="msg"></textarea></div>
+        <button class="btn btn-brand" type="submit">שליחה</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+      <ul class="social" id="social" aria-label="הרשתות החברתיות של התנועה"></ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>התנועה לזכויות הילד והילדה</b>
+    <p>שמות קודמים של התנועה: "התנועה האזרחית לזכויות הילד" ו"התנועה האזרחית לזכויות הילד והילדה".</p>
+    <p class="slogan">הזכויות שלי, שלנו, שלכן, שלכם. האחריות שלי, שלנו, שלכן, שלכם.</p>
+    <ul class="social" id="social2" aria-label="הרשתות החברתיות של התנועה"></ul>
+    <p>דוא"ל: <a id="footMail" href="#contact" style="color:#fff;direction:ltr;unicode-bidi:embed"></a></p>
+    <p>התנועה פועלת מאז 20.11.2010 בשיתוף ארגונים, עמותות, מוסדות חינוך ונבחרי ציבור.</p>
+  </div>
+</footer>
+
+<script>
+/* ===== ערכו כאן את פרטי הקשר והרשתות ===== */
+const EMAIL = 'tcmchildrights.il@gmail.com';
+/* כדי שהטופס ישלח הודעות בלי תוכנת מייל: פתחו חשבון חינם ב-formspree.io, צרו טופס, והדביקו כאן את הכתובת שקיבלתם (https://formspree.io/f/xxxxxx) */
+const FORM_ENDPOINT = '';
+const SOCIALS = [
+  {name:'פייסבוק',  url:'https://www.facebook.com/childrights', c:'#1877F2'},
+  {name:'אינסטגרם', url:'https://www.instagram.com/childrights.il', c:'#E1306C'},
+  {name:'תרדס',     url:'https://www.threads.net/@childrights.il', c:'#9B9B9B'},
+  {name:'יוטיוב',   url:'https://youtube.com/channel/UCOi1GnuAeMv6ZY_biIukL3g', c:'#FF0033'},
+  {name:'טיקטוק',   url:'https://www.tiktok.com/@childrights.il', c:'#25F4EE'},
+  {name:'טוויטר (X)', url:'https://x.com/childrightsil', c:'#8899A6'}
+];
+/* ========================================= */
+
+// שרשרת הילדים
+(function(){
+  var svg=document.getElementById('chain'); if(!svg) return;
+  var cols=['#FFC93C','#E6317F','#1768C9','#F7941D','#9B5DE5','#FFC93C','#E6317F','#1768C9','#F7941D'];
+  var hs=[74,52,90,60,100,66,84,48,78], base=178, n=hs.length, step=900/n, out='';
+  var pts=[];
+  for(var i=0;i<n;i++){
+    var cx=step/2+i*step, h=hs[i], r=11+h*0.10, w=18+h*0.14, top=base-h;
+    pts.push({cx:cx,y:top+h*0.42,w:w});
+  }
+  for(var j=0;j<n-1;j++){
+    var a=pts[j],b=pts[j+1];
+    out+='<path d="M'+(a.cx+a.w*0.7)+' '+a.y+' Q'+((a.cx+b.cx)/2)+' '+(Math.max(a.y,b.y)+10)+' '+(b.cx-b.w*0.7)+' '+b.y+'" stroke="'+cols[j]+'" stroke-width="7" stroke-linecap="round" fill="none" opacity=".9"/>';
+  }
+  for(var k=0;k<n;k++){
+    var cx2=pts[k].cx,h2=hs[k],r2=11+h2*0.10,w2=pts[k].w,t=base-h2;
+    out+='<g class="kid" style="animation-delay:'+(k*0.35)+'s"><circle cx="'+cx2+'" cy="'+(t-r2-4)+'" r="'+r2+'" fill="'+cols[k]+'"/><rect x="'+(cx2-w2)+'" y="'+t+'" width="'+(w2*2)+'" height="'+(h2+12)+'" rx="'+w2+'" fill="'+cols[k]+'"/></g>';
+  }
+  out+='<path d="M0 184Q75 172 150 184T300 184T450 184T600 184T750 184T900 184V190H0Z" fill="#5CB82E"/>';
+  svg.innerHTML=out;
+})();
+
+// קישורים לרשתות
+(function(){
+  ['social0','social','social2'].forEach(function(id){
+    var ul=document.getElementById(id); if(!ul) return;
+    SOCIALS.forEach(function(s){
+      if(!s.url) return;
+      var li=document.createElement('li'), a=document.createElement('a');
+      a.href=s.url; a.target='_blank'; a.rel='noopener'; a.textContent=s.name; a.style.setProperty('--c',s.c);
+      li.appendChild(a); ul.appendChild(li);
+    });
+  });
+  var fm=document.getElementById('footMail'); if(fm){fm.textContent=EMAIL; fm.href='mailto:'+EMAIL}
+})();
+
+// מייל והעתקה
+(function(){
+  var m=document.getElementById('mailText'); m.textContent=EMAIL;
+  var btn=document.getElementById('copyBtn'), st=document.getElementById('status');
+  btn.addEventListener('click',function(){
+    function ok(){btn.textContent='הועתק';setTimeout(function(){btn.textContent='העתקת הכתובת'},1800)}
+    function sel(){var r=document.createRange();r.selectNodeContents(m);var s=getSelection();s.removeAllRanges();s.addRange(r);st.textContent='סימנו את הכתובת, אפשר להעתיק אותה.'}
+    try{ navigator.clipboard.writeText(EMAIL).then(ok,sel) }catch(e){ sel() }
+  });
+  document.getElementById('contactForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var nm=document.getElementById('nm').value.trim(), em=document.getElementById('em').value.trim(), msg=document.getElementById('msg').value.trim();
+    if(!msg){st.textContent='כתבו כמה מילים בהודעה.';document.getElementById('msg').focus();return}
+    var topic=document.getElementById('topic').value;
+    if(FORM_ENDPOINT){
+      st.textContent='שולחים...';
+      fetch(FORM_ENDPOINT,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({topic:topic,name:nm,email:em,message:msg})})
+        .then(function(r){ if(r.ok){st.textContent='ההודעה נשלחה, תודה! נחזור אליכם בקרוב.';document.getElementById('contactForm').reset();} else {throw 0} })
+        .catch(function(){st.textContent='השליחה נכשלה. אפשר לכתוב ישירות אל '+EMAIL});
+      return;
+    }
+    var body=msg+'\n\n'+(nm?('שם: '+nm+'\n'):'')+(em?('מייל לחזרה: '+em):'');
+    var url='mailto:'+EMAIL+'?subject='+encodeURIComponent('פנייה דרך האתר: '+topic)+'&body='+encodeURIComponent(body);
+    st.textContent='פותחים את תוכנת המייל. אם לא נפתחה, אפשר לכתוב ישירות אל '+EMAIL;
+    location.href=url;
+  });
+})();
+</script>
+<script>
+(function(){
+  var de=document.documentElement;
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // timeline: show the first six milestones per decade
+  document.querySelectorAll('#path .tcs').forEach(function(ol){
+    var li=[].slice.call(ol.children);
+    if(li.length<=6)return;
+    li.slice(6).forEach(function(x){x.hidden=true});
+    ol.setAttribute('data-collapsed','');
+    var w=document.createElement('div');w.className='more';
+    var b=document.createElement('button');b.type='button';b.className='btn btn-line';
+    var n=li.length-6;b.textContent='עוד '+n+' אבני דרך';b.setAttribute('aria-expanded','false');
+    b.addEventListener('click',function(){var open=b.getAttribute('aria-expanded')==='true';li.slice(6).forEach(function(x){x.hidden=open});b.setAttribute('aria-expanded',String(!open));b.textContent=open?('עוד '+n+' אבני דרך'):'הצגה מקוצרת'});
+    w.appendChild(b);ol.after(w);
+  });
+  // gentle reveal on scroll
+  if(!reduce&&'IntersectionObserver' in window){
+    de.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    document.querySelectorAll('main section .wrap > *').forEach(function(el){el.classList.add('rv');io.observe(el)});
+  }
+})();
+</script>
+
+</body>
+</html>
